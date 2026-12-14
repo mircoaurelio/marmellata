@@ -2065,6 +2065,48 @@ SOFTWARE.
 .lab2 li+li{margin-top:6px}
 .lab2 li b{color:var(--ink);font-weight:500}
 
+/* QR in apertura */
+.ml-qr{display:flex;gap:16px;align-items:center;margin-top:26px;padding-top:20px;border-top:1px solid var(--sand-6)}
+.ml-qr svg{width:118px;height:118px;flex:none;border-radius:8px;box-shadow:0 0 0 1px var(--sand-6)}
+.ml-qr p{font-size:14.5px!important;line-height:1.4!important;color:var(--muted)}
+.ml-qr p b{display:block;color:var(--ink);font-weight:500;font-size:16px;margin-bottom:3px}
+.ml-qr a{display:block;margin-top:6px;color:var(--indigo-11);font:13px var(--code-font-family);text-decoration:none;word-break:break-all}
+.ml-title-side .ml-keys{margin-top:18px}
+
+/* Telefono: niente mappa, una slide sotto l'altra da scorrere */
+@media (max-width:760px){
+ html,body{height:auto;overflow:auto}
+ .shell{height:auto}
+ .stage{height:auto;overflow:visible;touch-action:auto}
+ .stage:after,.grid,.terrain,.next-preview,.ml-tracker,.ml-hand,.stage-counter,.notes-panel,.map-overlay,
+ .ml-shot,.ml-shot-meta,.ml-strip,.ml-keys,.ml-notes,.ml-qr svg,.lr-ill,.ml-demo>div:nth-child(2){display:none!important}
+ .world{position:static!important;width:auto!important;height:auto!important;transform:none!important}
+ .node{position:static!important;width:auto!important;height:auto!important;transform:none!important;border-bottom:1px solid var(--sand-6)}
+ .scene{visibility:visible!important;opacity:1!important;pointer-events:auto!important;height:auto!important;padding:34px 18px 38px!important;overflow-x:hidden}
+ .ml-scene h2,.editorial-scene h2{font-size:30px!important;line-height:1.12!important}
+ .ml-title-grid .speaker-title{font-size:46px!important}
+ .ml-title-grid{height:auto!important;padding-bottom:0}
+ .ml-title-side{border-left:0!important;padding-left:0!important;border-top:1px solid var(--sand-7);padding-top:18px}
+ .ml-title-side p,.ml-intro,.ml-lede{font-size:17px!important}
+ .ml-qr{margin-top:16px}
+ :is(.ml-title-grid,.ml-deep,.ml-route,.ml-groups,.ml-roles,.ml-proc,.ml-instr,.ml-cycle,.flow7,.roles8,.lab2,
+  .ml-stat-row,.ml-levels,.ml-clock,.ml-doc-pair,.lr-hero,.lr-services,.ml-lab3,.ml-signs,.ml-agenda,.ml-drift,
+  .ml-demo,.ml-traps,.ml-two,.ml-wiki,.ml-pcards,.ml-dl){grid-template-columns:1fr!important;gap:14px!important}
+ .ml-dl dt{margin-top:10px}
+ .ml-check{columns:1!important}
+ .flow7:before,.ml-cycle:before{display:none}
+ .ml-proc>div:first-child>[data-at],.ml-demo-copy [data-at]{display:block!important;margin-bottom:18px}
+ .ml-instr pre,.ml-skill pre{height:auto!important;max-height:440px;font-size:11.5px!important;white-space:pre-wrap}
+ .ml-doc-b,.ml-doc{overflow-x:auto}
+ .files7{display:block;overflow-x:auto;font-size:13px}
+ .lr-phone,.lr-art{width:min(300px,100%)!important}
+ .ml-route .who,.who-bar{justify-content:flex-start}
+ .ml-roles>div:first-child{display:flex;flex-wrap:wrap;gap:6px}
+ .ml-roles .tool-choice{flex:1 1 45%}
+ img,svg,table,pre{max-width:100%}
+ .progress-bar{position:fixed}
+}
+
 .who-bar{justify-content:flex-end}
 .who-bar .who-note{margin-left:6px}
 .rt.w{background:var(--sand-3);color:var(--sand-10);border:1px solid var(--sand-6)}
@@ -2088,6 +2130,7 @@ SOFTWARE.
 <div class="scene opening-scene"><div class="ml-title-grid">
 <div><h2 class="speaker-title">Il progetto di team<br><em>in Claude</em></h2><p class="speaker-role">Impostiamo insieme il progetto Claude di La Rue, poi lo replichiamo sugli altri clienti<span>AI Champion, lezione 2 · Mirco De Vito · Marmellata Lab</span></p></div>
 <div class="ml-title-side"><p>Si lavora sul portatile, sui file veri di La Rue, direttamente in Claude.</p><p>A fine lezione il progetto La Rue è condiviso con il team e c’è un template per gli altri clienti.</p>
+<div class="ml-qr"><svg role="img" aria-label="QR code del link alla presentazione" viewBox="0 0 132 132" class="segno"><g transform="scale(4)"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#1c2024" d="M2 2.5h7m4 0h5m1 0h3m2 0h7m-29 1h1m5 0h1m1 0h1m1 0h1m1 0h6m1 0h2m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m2 0h1m4 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h2m2 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m2 0h4m3 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h2m2 0h7m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-18 1h1m1 0h1m1 0h3m2 0h1m-21 1h1m1 0h1m1 0h1m1 0h1m2 0h1m2 0h2m1 0h3m1 0h2m3 0h1m2 0h1m-28 1h1m1 0h1m4 0h1m1 0h1m3 0h1m2 0h1m4 0h2m2 0h1m2 0h1m-29 1h1m5 0h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m2 0h3m-29 1h4m1 0h1m1 0h2m1 0h1m2 0h2m2 0h1m2 0h1m1 0h2m3 0h1m-28 1h1m2 0h1m2 0h2m3 0h3m3 0h1m1 0h4m2 0h1m1 0h2m-27 1h1m1 0h1m2 0h1m3 0h1m1 0h2m1 0h3m1 0h3m2 0h1m2 0h1m-29 1h4m1 0h6m1 0h1m9 0h1m2 0h1m1 0h2m-28 1h2m1 0h1m3 0h6m1 0h1m1 0h3m3 0h1m1 0h1m1 0h1m-24 1h3m1 0h2m3 0h1m2 0h2m1 0h5m1 0h1m1 0h2m-28 1h2m1 0h2m4 0h4m2 0h2m2 0h1m1 0h1m2 0h2m1 0h1m-29 1h1m1 0h2m1 0h2m1 0h3m3 0h1m2 0h2m1 0h5m2 0h2m-28 1h3m1 0h1m1 0h2m3 0h6m1 0h2m2 0h3m1 0h1m-28 1h1m2 0h1m2 0h1m1 0h17m-17 1h3m1 0h1m3 0h1m2 0h2m3 0h1m1 0h3m-29 1h7m2 0h3m1 0h1m3 0h1m1 0h2m1 0h1m1 0h2m1 0h2m-29 1h1m5 0h1m6 0h2m1 0h2m2 0h1m3 0h2m1 0h2m-29 1h1m1 0h3m1 0h1m1 0h4m2 0h4m2 0h5m-25 1h1m1 0h3m1 0h1m2 0h1m1 0h2m10 0h2m1 0h3m-29 1h1m1 0h3m1 0h1m1 0h2m8 0h4m1 0h3m2 0h1m-29 1h1m5 0h1m2 0h1m6 0h6m5 0h1m-28 1h7m1 0h2m2 0h2m1 0h3m1 0h2m2 0h1m3 0h2"/></g></svg><p><b>Seguite dal telefono</b>Inquadrate il codice per aprire la presentazione e salvare il link.<a href="https://mircoaurelio.github.io/marmellata/">mircoaurelio.github.io/marmellata</a></p></div>
 <p class="ml-keys"><kbd>→</kbd> passo successivo &nbsp; <kbd>←</kbd> indietro &nbsp; <kbd>i</kbd> indice<br><kbd>n</kbd> note relatore &nbsp; <kbd>f</kbd> schermo intero</p></div>
 </div></div>
 <aside class="ml-notes"><p>Tutti con il portatile aperto su claude.ai, con l’account dell’agenzia. Chi non ha accesso al piano Team lo dice subito.</p></aside>
@@ -3327,6 +3370,17 @@ new ResizeObserver(()=>{width=stage.clientWidth;height=stage.clientHeight;placeT
 reduced.addEventListener('change',()=>{cancelAnimationFrame(frame);camera=target(stops[active]);paint();arrived();});
 const initialStop=/^#tappa-(\d+)$/.exec(location.hash);
 ready=true;go(initialStop?Number(initialStop[1])-1:0,true);
+})();
+</script>
+<script>
+(function(){
+ const mq=matchMedia('(max-width:760px)');
+ const scenes=()=>document.querySelectorAll('.node .scene');
+ function free(){if(!mq.matches)return;scenes().forEach(s=>{if(s.inert)s.inert=false;if(s.getAttribute('aria-hidden')==='true')s.setAttribute('aria-hidden','false');});}
+ new MutationObserver(free).observe(document.getElementById('world'),{subtree:true,attributes:true,attributeFilter:['inert','aria-hidden']});
+ function jump(){if(!mq.matches)return;const m=/^#tappa-(\d+)$/.exec(location.hash);const n=document.querySelectorAll('.node')[m?Number(m[1])-1:-1];if(n)n.scrollIntoView();}
+ free();if(location.hash)setTimeout(jump,50);
+ mq.addEventListener('change',()=>{free();});
 })();
 </script>
 </body>
