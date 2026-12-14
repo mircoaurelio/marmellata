@@ -2070,6 +2070,15 @@ SOFTWARE.
 .skr{display:grid;grid-template-columns:230px 1fr;gap:44px;margin-top:24px;align-items:start}
 .skr .ml-prompt+.ml-prompt{margin-top:10px}
 .skr .ml-dl{margin-top:18px}
+.flow4{grid-template-columns:repeat(4,1fr)!important;gap:22px!important}
+.flow4 h3{font-size:21px!important}
+.flow4 p{font-size:15px!important}
+.flow4 .r-ai{--rc:var(--sand-11)}
+.img-out{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.img-out>div{border:1px solid var(--sand-6);border-radius:12px;background:var(--sand-1);padding:14px 16px}
+.img-out h3{font-size:18px!important;margin:0 0 6px}
+.img-out p{font-size:15px;line-height:1.45;color:var(--muted)}
+@media (max-width:760px){.flow4,.img-out{grid-template-columns:1fr!important}}
 .tree{margin:0;font:13.5px/1.5 var(--code-font-family);color:var(--ink);background:var(--sand-1);border:1px solid var(--sand-6);border-radius:12px;padding:16px 18px;white-space:pre}
 .tree i{font-style:normal;color:var(--sand-9)}
 .tree em{font-style:normal;color:var(--muted);font-family:var(--default-font-family,inherit);font-size:12.5px}
@@ -3205,10 +3214,27 @@ Al massimo tre righe: quante righe, quante con dati mancanti, chi deve approvare
 <aside class="ml-notes"><p>Quando arriva in Italia, buona parte della colonna “autonomo” della slide precedente si potrà fare dentro l’abbonamento.</p><p>Il metodo non cambia: Claude prepara, una persona approva.</p></aside>
 </article>
 
+<article class="node" data-title="Proposte di immagini in arrivo" data-group="Dopo il corso" data-topic="dopo">
+<div class="scene ml-scene"><div class="who-bar"><span class="rt do r-des">Designer</span><span class="rt do r-dc">Direzione creativa</span><span class="rt r-smm w">SMM</span></div><h2>In futuro: le proposte di immagini arrivano da sole</h2>
+<p class="ml-intro">Il generatore di immagini si collega a Claude con un connettore MCP. Quando una riga del PED passa ad Approvato, il designer trova già le prime proposte, senza averle chieste.</p>
+<div class="flow7 flow4">
+<div class="r-str"><span class="rt r-str">Strategia</span><h3>Riga approvata</h3><p>Il concept del post è approvato nel PED: è il segnale che fa partire tutto.</p><span class="st ok">Approvato</span></div>
+<div class="r-ai"><span class="rt r-all">Claude</span><h3>Scrive le richieste</h3><p>Dal concept, dal brandbook e dagli esempi buoni del cliente, una richiesta per ogni variante.</p></div>
+<div class="r-ai"><span class="rt r-all">Generatore · MCP</span><h3>Crea le varianti</h3><p>Tre proposte per post, nei formati del PED: 4:5 per il feed, 9:16 per storie e reel.</p></div>
+<div class="r-des"><span class="rt r-des">Designer</span><h3>Sceglie e rifinisce</h3><p>Tiene una proposta, la corregge o le scarta tutte. Poi la direzione creativa approva.</p><span class="st da">Da approvare</span></div>
+</div>
+<div class="img-out">
+<div><h3>Per mail</h3><p>Ogni mattina una mail al designer con le anteprime dei post approvati il giorno prima e il link alla cartella.</p></div>
+<div><h3>Nel file delle proposte</h3><p><code>proposte-[cliente]-[aaaa-mm]-DA-APPROVARE.xlsx</code>: una riga per variante, con concept, link all’immagine, Stato e Note review.</p></div>
+</div>
+<p class="ml-sources" style="margin-top:16px">Parte da solo, quindi consuma crediti API e i crediti del generatore. In agenzia oggi si usa Higgsfield: va verificato se offre un connettore MCP, altrimenti il passaggio si fa con Make.</p></div>
+<aside class="ml-notes"><p>Sono proposte, non contenuti: lo stile lo decidono brandbook ed esempi del cliente, la scelta il designer. Senza questi file in ogni cartella cliente le proposte escono generiche: è il brand hub (A01) del backlog.</p><p>Quando arriverà Duet, lo stesso giro potrà partire dentro l’abbonamento.</p></aside>
+</article>
+
 <article class="node" data-title="Come è fatta la repo" data-group="Dopo il corso" data-topic="dopo">
 <div class="scene ml-scene"><div class="who-bar"><span class="rt do r-own">Owner</span><span class="who-note">e chi mantiene le skill</span></div><h2>Come è fatta la repo di Marmellata</h2>
 <div class="ml-deep trk" style="margin-top:20px">
-<div><pre class="tree"><span class="prv"><b>marmellata/</b></span>                      <em>repo privata dell’agenzia</em>
+<div><pre class="tree"><span class="prv"><b>marmellata-lab/</b></span>                  <em>repo privata dell’agenzia</em>
 <i>├─</i> <b>CLAUDE.md</b>                      <em>chi siamo, regole, @import</em>
 <i>├─</i> .claude/
 <i>│  ├─</i> settings.json                <em>plugin attivi, permessi</em>
@@ -3240,7 +3266,7 @@ Al massimo tre righe: quante righe, quante con dati mancanti, chi deve approvare
 <dt>hooks · .mcp.json</dt><dd>Controlli che partono da soli, per esempio sul nome del file, e collegamenti agli strumenti.</dd>
 <dt>automazioni/</dt><dd>Quello che parte senza una persona: crediti API, con un responsabile.</dd>
 </dl></div></div></div>
-<aside class="ml-notes"><p>È la struttura che Claude Code legge oggi: CLAUDE.md e .claude/ per il progetto, un plugin con skills, agents, hooks e .mcp.json per il metodo da distribuire. Se manca CLAUDE.md, Claude Code legge anche un AGENTS.md.</p><p>La cartella clienti/ resta privata. Chi non usa Claude Code non la vede: per loro il cliente vive nel progetto Claude condiviso.</p><p>Le skill da scrivere sono esempi: l’elenco vero esce dalla mappatura dei processi, partendo dai passaggi che oggi richiedono più ore.</p></aside>
+<aside class="ml-notes"><p>È la struttura che Claude Code legge oggi: CLAUDE.md e .claude/ per il progetto, un plugin con skills, agents, hooks e .mcp.json per il metodo da distribuire. Se manca CLAUDE.md, Claude Code legge anche un AGENTS.md.</p><p>Il modello vuoto, senza clienti, è nella cartella area-di-lavoro/ di marmellata-skills: si copia in una repo privata. La cartella clienti/ resta privata. Chi non usa Claude Code non la vede: per loro il cliente vive nel progetto Claude condiviso.</p><p>Le skill da scrivere sono esempi: l’elenco vero esce dalla mappatura dei processi, partendo dai passaggi che oggi richiedono più ore.</p></aside>
 </article>
 
 <article class="node" data-title="Le skill in una repo" data-group="Dopo il corso" data-topic="dopo">
