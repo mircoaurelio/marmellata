@@ -2070,7 +2070,7 @@ SOFTWARE.
 .skr{display:grid;grid-template-columns:230px 1fr;gap:44px;margin-top:24px;align-items:start}
 .skr .ml-prompt+.ml-prompt{margin-top:10px}
 .skr .ml-dl{margin-top:18px}
-.flow4{grid-template-columns:repeat(4,1fr)!important;gap:22px!important}
+.flow4{grid-template-columns:repeat(4,1fr)!important;gap:22px!important;margin-top:20px!important}
 .flow4 h3{font-size:21px!important}
 .flow4 p{font-size:15px!important}
 .flow4 .r-ai{--rc:var(--sand-11)}
@@ -2083,11 +2083,11 @@ SOFTWARE.
 .pv{position:relative;margin:0;border-radius:8px;overflow:hidden;background:var(--sand-4);box-shadow:0 0 0 1px var(--sand-6)}
 .pv img{display:block;width:100%;height:100%;object-fit:cover}
 .pv figcaption{position:absolute;left:6px;bottom:6px;font-size:11px;line-height:1;padding:4px 6px;border-radius:5px;background:rgba(255,255,255,.88);color:var(--ink)}
-.pv.f45{width:104px;height:130px}.pv.f916{width:73px;height:130px}
+.pv.f45{width:92px;height:115px}.pv.f916{width:65px;height:115px}
 .pv-tab{width:100%;border-collapse:collapse;font-size:13px}
-.pv-tab td{padding:5px 6px;border-top:1px solid var(--sand-6);vertical-align:middle;color:var(--muted)}
+.pv-tab td{padding:3px 6px;border-top:1px solid var(--sand-6);vertical-align:middle;color:var(--muted)}
 .pv-tab tr:first-child td{border-top:0}
-.pv-tab .pv{width:34px;height:42px;border-radius:5px}
+.pv-tab .pv{width:30px;height:37px;border-radius:5px}
 .pv-tab b{color:var(--ink);font-weight:500}
 @keyframes pvIn{0%{opacity:0;transform:translateY(14px) scale(.94);filter:blur(14px) saturate(.2)}55%{opacity:1;filter:blur(5px) saturate(.6)}100%{opacity:1;transform:none;filter:none}}
 @keyframes rowIn{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
@@ -3245,7 +3245,7 @@ Al massimo tre righe: quante righe, quante con dati mancanti, chi deve approvare
 <div class="r-ai"><span class="rt r-all">Generatore · MCP</span><h3>Crea le varianti</h3><p>Tre proposte per post, nei formati del PED: 4:5 per il feed, 9:16 per storie e reel.</p></div>
 <div class="r-des"><span class="rt r-des">Designer</span><h3>Sceglie e rifinisce</h3><p>Tiene una proposta, la corregge o le scarta tutte. Poi la direzione creativa approva.</p><span class="st da">Da approvare</span></div>
 </div>
-<div class="img-out">
+<div class="img-out" style="margin-top:16px">
 <div><h3>Per mail</h3><p class="mail-h">Claude · Proposte per [cliente], post del 14</p><div class="pv-row"><figure class="pv f45"><img src="https://images.unsplash.com/photo-1623334044303-241021148842?w=208&h=260&fit=crop&q=70&auto=format" alt="croissant su un tavolo" loading="lazy" decoding="async"><figcaption>Variante 1 · 4:5</figcaption></figure><figure class="pv f45"><img src="https://images.unsplash.com/photo-1769138886135-93d1dd8ac06a?w=208&h=260&fit=crop&q=70&auto=format" alt="croissant e caffè" loading="lazy" decoding="async"><figcaption>Variante 2 · 4:5</figcaption></figure><figure class="pv f916"><img src="https://images.unsplash.com/photo-1768203631935-da182455aa6d?w=146&h=260&fit=crop&q=70&auto=format" alt="baguette appena sfornate" loading="lazy" decoding="async"><figcaption>9:16</figcaption></figure></div></div>
 <div><h3>Nel file delle proposte</h3><p class="mail-h">proposte-[cliente]-[aaaa-mm]-DA-APPROVARE.xlsx</p><table class="pv-tab">
 <tr><td><figure class="pv"><img src="https://images.unsplash.com/photo-1623334044303-241021148842?w=68&h=84&fit=crop&q=70&auto=format" alt="" loading="lazy" decoding="async"></figure></td><td><b>[gg/mm]</b> · [rubrica]</td><td>Variante 1 · 4:5</td><td><span class="st da">Da approvare</span></td></tr>
@@ -3253,7 +3253,7 @@ Al massimo tre righe: quante righe, quante con dati mancanti, chi deve approvare
 <tr><td><figure class="pv"><img src="https://images.unsplash.com/photo-1768203631935-da182455aa6d?w=68&h=84&fit=crop&q=70&auto=format" alt="" loading="lazy" decoding="async"></figure></td><td><b>[gg/mm]</b> · [rubrica]</td><td>Variante 3 · 9:16</td><td><span class="st da">Da approvare</span></td></tr>
 </table></div>
 </div>
-<p class="ml-sources" style="margin-top:16px">Parte da solo, quindi consuma crediti API e i crediti del generatore. In agenzia oggi si usa Higgsfield: va verificato se offre un connettore MCP, altrimenti il passaggio si fa con Make.</p><p class="img-credit">Foto di esempio da Unsplash: Conor Brown, Inc inductgroup, Lee Milo.</p></div>
+<p class="ml-sources" style="margin-top:10px">Parte da solo, quindi consuma crediti API e i crediti del generatore. In agenzia oggi si usa Higgsfield: va verificato se offre un connettore MCP, altrimenti il passaggio si fa con Make.</p><p class="img-credit">Foto di esempio da Unsplash: Conor Brown, Inc inductgroup, Lee Milo.</p></div>
 <aside class="ml-notes"><p>Sono proposte, non contenuti: lo stile lo decidono brandbook ed esempi del cliente, la scelta il designer. Senza questi file in ogni cartella cliente le proposte escono generiche: è il brand hub (A01) del backlog.</p><p>Quando arriverà Duet, lo stesso giro potrà partire dentro l’abbonamento.</p></aside>
 </article>
 
