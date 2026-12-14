@@ -2017,6 +2017,53 @@ SOFTWARE.
 .lr-check .ko:before{content:'✗ ';color:#b8452f;font-weight:600}
 .has-tracker .lr-hero{grid-template-columns:330px 1fr;gap:20px}
 
+
+/* Ruoli e bozze da approvare */
+.rt{--rc:#888;display:inline-flex;align-items:center;font-size:12.5px;font-weight:500;line-height:1;border-radius:20px;padding:5px 10px;color:#fff;background:var(--rc);border:1px solid var(--rc);white-space:nowrap}
+.rt.w{background:transparent;color:var(--rc);border-style:dashed}
+.r-own{--rc:#4b4b4b}.r-smm{--rc:#3e63dd}.r-acc{--rc:#2b9a66}.r-str{--rc:#6e56cf}.r-dc{--rc:#c2298a}.r-des{--rc:#e5670f}.r-pro{--rc:#d13f45}.r-adv{--rc:#0d9488}.r-all{--rc:var(--sand-11)}
+.who-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 16px;font-size:13px;color:var(--muted)}
+.who-bar>b{font-weight:600;color:var(--ink);font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-right:2px}
+.who-bar>i{width:1px;height:18px;background:var(--sand-7);margin:0 8px}
+.who-bar .who-note{margin-left:10px;font-size:13px;color:var(--muted)}
+.ml-route .who .rt{font-size:11px;padding:3px 7px;margin:2px 2px 0 0}
+.ml-route .who{line-height:1.9}
+.roles8{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.roles8>div{border:1px solid var(--sand-6);border-top:4px solid var(--rc);border-radius:10px;background:var(--sand-1);padding:12px 14px}
+.roles8 h3{font-size:19px!important;margin:8px 0 6px;letter-spacing:-.02em}
+.roles8 p{font-size:13.5px;line-height:1.4;color:var(--muted)}
+.roles8 p b{color:var(--ink);font-weight:500}
+.roles8 .perm{margin-top:8px;font-size:12px;color:var(--rc)}
+.flow7{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:34px;position:relative}
+.flow7:before{content:'';position:absolute;left:10px;right:10px;top:9px;height:2px;background:var(--sand-8)}
+.flow7>div{position:relative;padding-top:30px}
+.flow7>div:before{content:'';position:absolute;top:0;left:0;width:18px;height:18px;border-radius:50%;background:var(--rc);box-shadow:0 0 0 4px var(--paper)}
+.flow7 h3{font-size:18px!important;line-height:1.2;margin:8px 0 6px}
+.flow7 p{font-size:13.5px;line-height:1.4;color:var(--muted)}
+.flow7 .st{margin-top:8px}
+.st{display:inline-block;font-size:11.5px;font-weight:600;border-radius:10px;padding:2px 8px;white-space:nowrap;border:1px solid transparent}
+.st.da{background:#fff4c2;color:#7a5b00;border-color:#f0d977}
+.st.cor{background:#ffe3cf;color:#9a4300;border-color:#f5b98d}
+.st.ok{background:#d9f2e1;color:#1f6b3d;border-color:#9ed8b3}
+.st.pub{background:#dce8ff;color:#2b4fa8;border-color:#a9c1f5}
+.st.prog{background:var(--sand-4);color:var(--sand-11);border-color:var(--sand-7)}
+.st.fare{background:#efe7ff;color:#5b3fb0;border-color:#c9b8f3}
+.ml-doc tr.da td{background:#fffbe8}
+.ml-doc tr.ok td{background:#f2fbf5}
+.ml-doc tr.cor td{background:#fff5ee}
+.ml-doc td.new,.ml-doc th.new{border-left:2px solid #e0b400}
+.st-legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:14px;font-size:13.5px;color:var(--muted);align-items:center}
+.files7{width:100%;border-collapse:collapse;margin-top:22px;font-size:14.5px;line-height:1.35}
+.files7 th{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);text-align:left;padding:0 10px 8px;border-bottom:1px solid var(--sand-7)}
+.files7 td{padding:9px 10px;border-bottom:1px solid var(--sand-5);vertical-align:top}
+.files7 code{font:13px var(--code-font-family);color:var(--indigo-11)}
+.files7 small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.lab2{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px}
+.lab2>div{border:1px solid var(--sand-6);border-radius:12px;background:var(--sand-1);padding:16px 18px}
+.lab2 h3{font-size:24px!important;letter-spacing:-.025em;margin:10px 0 4px}
+.lab2 ol{margin:10px 0 0 18px;font-size:15.5px;line-height:1.45;color:var(--muted)}
+.lab2 li+li{margin-top:6px}
+.lab2 li b{color:var(--ink);font-weight:500}
 </style>
 </head>
 <body class="radix-themes light">
@@ -2067,7 +2114,7 @@ SOFTWARE.
 </article>
 
 <article class="node" data-title="Creare la skill, clic per clic" data-group="Segnali AI" data-topic="segnali">
-<div class="scene ml-scene" data-steps="3" data-step-labels="Comprimi|Carica|Usala" data-strip="Cartella|ZIP|Upload|Uso"><h2>Creare la skill, clic per clic</h2>
+<div class="scene ml-scene" data-steps="3" data-step-labels="Comprimi|Carica|Usala" data-strip="Cartella|ZIP|Upload|Uso"><div class="who-bar"><b>Fa</b><span class="rt r-own">Owner</span><i></i><span>Gli altri guardano e la usano dopo, già condivisa</span></div><h2>Creare la skill, clic per clic</h2>
 <div class="ml-proc">
 <div>
 <div data-at="0"><h3>Crea la cartella e il file</h3><p class="ml-where">Una cartella <b>segnali-ai</b> con dentro un file di testo <b>SKILL.md</b>.</p><p class="ml-where">Il contenuto è nella slide successiva: copialo e incollalo nel file.</p><p class="ml-say">Il nome della cartella e il campo name del file devono coincidere.</p></div>
@@ -2226,20 +2273,29 @@ Non giudicare chi ha scritto il testo. Correggi il testo.</pre></div>
 <article class="node" data-title="Il percorso di oggi" data-group="Apertura" data-topic="apertura">
 <div class="scene ml-scene"><h2>Il percorso di oggi</h2>
 <div class="ml-route" style="grid-template-columns:repeat(6,1fr)">
-<div><h3>Il cliente</h3><p>La Rue Baguette e i suoi quattro servizi.</p><p class="who">Tutti · 5 minuti</p></div>
-<div><h3>Le impostazioni</h3><p>Connettori e skill per tutta l’agenzia, una volta sola.</p><p class="who">Amministratore · 10 minuti</p></div>
-<div class="key"><h3>I materiali</h3><p>Quali file servono, come si preparano, cosa resta fuori.</p><p class="who">Tutti · 40 minuti</p></div>
-<div><h3>Il progetto</h3><p>Crea, riempi, condividi, prova.</p><p class="who">Tutti · 30 minuti</p></div>
-<div><h3>Nel lavoro</h3><p>Prompt pronti per ogni ruolo, dentro il ciclo del PED.</p><p class="who">Tutti · 15 minuti</p></div>
-<div class="key"><h3>Laboratorio</h3><p>Ognuno imposta il progetto di un cliente che segue.</p><p class="who">Tutti · 30 minuti</p></div>
+<div><h3>Il cliente</h3><p>La Rue Baguette e i suoi quattro servizi.</p><p class="who"><span class="rt r-all">Tutti</span> · 5′</p></div>
+<div><h3>Le impostazioni</h3><p>Connettori e skill per tutta l’agenzia, una volta sola.</p><p class="who"><span class="rt r-own">Owner</span> · gli altri guardano · 10′</p></div>
+<div class="key"><h3>I materiali</h3><p>Quali file servono. Ognuno prepara quello che conosce meglio.</p><p class="who"><span class="rt r-smm">SMM</span><span class="rt r-acc">Account</span><span class="rt r-str">Strategia</span><span class="rt r-dc">Direzione creativa</span><span class="rt r-des">Designer</span><span class="rt r-pro">Foto e video</span><span class="rt r-adv">ADV</span> · 40′</p></div>
+<div><h3>Il progetto</h3><p>Crea, riempi, condividi, prova.</p><p class="who"><span class="rt r-smm">SMM</span> clicca, gli altri guardano · 30′</p></div>
+<div><h3>Nel lavoro</h3><p>Un prompt per ruolo e i file Excel da approvare.</p><p class="who"><span class="rt r-all">Ognuno il suo</span> · 25′</p></div>
+<div class="key"><h3>Laboratorio</h3><p>Due binari: chi tiene un cliente crea il progetto, gli altri producono un file da approvare.</p><p class="who"><span class="rt r-all">Tutti</span> · 30′</p></div>
 </div>
-<p class="ml-goal">I materiali prendono più tempo perché la qualità delle risposte dipende dai file caricati.</p></div>
+<p class="ml-goal">I materiali prendono più tempo perché la qualità delle risposte dipende dai file caricati. In ogni slide, in alto, c’è scritto chi fa il passaggio e chi guarda.</p></div>
 <aside class="ml-notes"><p>Fate cliccare sul proiettore la SMM che segue La Rue: sarà lei a tenere il progetto aggiornato. Gli altri seguono sul proprio schermo senza creare doppioni.</p></aside>
+</article>
+
+
+<article class="node" data-title="Chi fa cosa" data-group="Apertura" data-topic="apertura">
+<div class="scene ml-scene"><h2>Chi fa cosa, con i colori</h2>
+<p class="ml-intro">Tutti hanno Claude, ma non tutti fanno tutti i passaggi. Ogni slide indica in alto chi clicca: <span class="rt r-smm">SMM</span> pieno vuol dire che lo fai tu, <span class="rt r-smm w">SMM</span> tratteggiato vuol dire che guardi.</p>
+<div class="roles8"><div class="r-own"><span class="rt r-own">Owner</span><h3>Owner dell’organizzazione</h3><p><b>In aula</b> connettori, skill e regole per tutti, una volta sola.</p><p style="margin-top:6px"><b>Con Claude</b> —</p><p class="perm">una persona sola</p></div><div class="r-smm"><span class="rt r-smm">SMM</span><h3>Social media manager</h3><p><b>In aula</b> crea, riempie e condivide il progetto del cliente.</p><p style="margin-top:6px"><b>Con Claude</b> indicazioni PED, caption, community.</p><p class="perm">Can edit · tiene il progetto</p></div><div class="r-acc"><span class="rt r-acc">Account</span><h3>Account</h3><p><b>In aula</b> prepara <code>brief-e-call.md</code> e i template.</p><p style="margin-top:6px"><b>Con Claude</b> mail di consegna, modifiche del cliente per persona.</p><p class="perm">Can edit</p></div><div class="r-str"><span class="rt r-str">Strategia</span><h3>Strategia</h3><p><b>In aula</b> controlla i file prima del caricamento.</p><p style="margin-top:6px"><b>Con Claude</b> review delle indicazioni PED.</p><p class="perm">Can edit · approva le indicazioni</p></div><div class="r-dc"><span class="rt r-dc">Direzione creativa</span><h3>Direzione creativa</h3><p><b>In aula</b> scrive <code>brandbook.md</code> ed <code>esempi.md</code>.</p><p style="margin-top:6px"><b>Con Claude</b> review dei contenuti prima della consegna.</p><p class="perm">Can edit · approva i contenuti</p></div><div class="r-des"><span class="rt r-des">Designer</span><h3>Designer</h3><p><b>In aula</b> controlla colori, font e logo nel brandbook.</p><p style="margin-top:6px"><b>Con Claude</b> testi in grafica, controllo brand.</p><p class="perm">Can view</p></div><div class="r-pro"><span class="rt r-pro">Foto e video</span><h3>Foto e video</h3><p><b>In aula</b> prepara il template della shooting list.</p><p style="margin-top:6px"><b>Con Claude</b> shooting list, scalette, tagli video.</p><p class="perm">Can view</p></div><div class="r-adv"><span class="rt r-adv">ADV</span><h3>ADV</h3><p><b>In aula</b> esporta i numeri per il report del trimestre.</p><p style="margin-top:6px"><b>Con Claude</b> piano ADV, copertura dei post.</p><p class="perm">Can view, oppure Can edit se aggiorna il report</p></div></div>
+<p class="ml-sources" style="margin-top:14px">Ruoli e approvazioni dalla mappatura dei processi (scheda Team e schede P1–P3).</p></div>
+<aside class="ml-notes"><p>Nella prima parte chi non tiene un cliente non deve creare niente: guarda e prepara il file che conosce. Nel laboratorio ha un binario suo.</p><p>Le approvazioni sono quelle di oggi: le indicazioni le approva la strategia, i contenuti la direzione creativa, al cliente consegna solo l’account.</p></aside>
 </article>
 
 <!-- ============ IL CLIENTE ============ -->
 <article class="node has-tracker" data-title="Il cliente: La Rue Baguette" data-group="Il cliente" data-topic="cliente" data-list="servizi" data-list-label="Il cliente" data-list-sub="La Rue Baguette">
-<div class="scene ml-scene"><h2>Il cliente: La Rue Baguette</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Per</b><span class="rt r-all">Tutti</span></div><h2>Il cliente: La Rue Baguette</h2>
 <div class="lr-hero">
 <div class="lr-brand">
 <img class="lr-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOTMiIGhlaWdodD0iNTAiIHZpZXdCb3g9IjAgMCAxOTMgNTAiIGZpbGw9Im5vbmUiPjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF8yMjNfMjApIj48cGF0aCBkPSJNNjguMzAzMyA0NS45MTMzQzY5LjA5NDQgNDIuMjk0OSA3NS4yODc5IDI3LjM3NjYgNzUuMjg3OSAyNy4zNzY2Qzc0LjcxNTUgMjUuNzk3NSA3My4yNDg2IDI1LjQ5OTkgNzEuNTAzNCAyNS42MDdMNzAuMzc0NCAyNi4yNDk4QzY4Ljc1MjUgMjUuMDM5NyA2Ni45MzU4IDI0LjY4NjYgNjUuMDcxNCAyNC43NDYxQzYyLjg5MyAyNC44MTM1IDYwLjc5IDI1LjU2MzQgNTguOTc3MyAyNi43NjU2QzU1LjM1MTggMjkuMTcgNTQuMDE2MSAzMS43MTcyIDUyLjE5OTQgMzYuMTAxNEM1MS4zMDkgMzguMjUxOSA1MS4wNjY1IDQwLjYxNjYgNTEuNTE5NyA0Mi45MDE5VjQyLjkyOTdDNTEuNTE5NyA0Mi45Mjk3IDUyLjU4NSA0Ni40NDEgNTUuNzYxMyA0Ny4wNzE5QzU5LjM3ODggNDcuNDU2OCA2Mi4yNDEgNDUuODA2MiA2NC41Mzg3IDQyLjY1MkM2NC4zNDc5IDQ0LjQxMzYgNjQuOTA4NCA0NS42NzUzIDY1LjMwNiA0Ni4zMjJDNjUuODMwNyA0Ny4xNzkgNjcuODcgNDguMDc1NyA2OS4wOTA0IDQ3LjQzMjlDNjkuNDIwNCA0Ny4yNTg0IDY5LjI5MzIgNDYuNzU0NSA2OC45MjM1IDQ2LjczMDdDNjguNTE0IDQ2LjcwMjkgNjguMjE1OSA0Ni4zMTggNjguMzAzMyA0NS45MTczVjQ1LjkxMzNaTTU3LjMwMzcgNDUuMzgxN0M1Ny4xMjA4IDQ1LjM4OTYgNTUuNzEzNiA0NS4zODE3IDU1LjQ0MzMgNDMuOTc3MUM1NC42NjQxIDM5LjkyNjIgNTcuODI0NSAzNS40NjY2IDYwLjE2OTkgMzIuNTkwMUM2Mi43NTM4IDI5LjU3NDcgNjQuODI0OSAyOC4wNzg5IDY3Ljg4NTkgMjcuNzg5MkM2OC43MTY4IDI3LjcwOTkgNjkuODUzNyAyOC4xMTQ2IDY5LjczNDQgMjguNDU1OEM2Ny4zNTcyIDM1LjE0NTIgNjEuNjU2NiA0NS4yMTUgNTcuMzAzNyA0NS4zODE3WiIgZmlsbD0iIzdEMDAwMyI+PC9wYXRoPjxwYXRoIGQ9Ik01OC43MjI5IDIuNzkzMjFDNTguMDU1IDEuMzY0ODYgNTYuMTAzMiAwLjI2OTggNTQuNTIxIDAuMjY5OEM0OS42NjMyIDAuMjU3ODk3IDQ0LjMwODUgMS41NDM0MSAzOC40OTY2IDkuNDgyNjJDMzYuNDA5NiAxMi4zMzUzIDM1LjY5MDEgMTQuMDA1NyAzMy45ODQ3IDE3LjA0MDlDMzMuMTg5NiAxOC40NTM0IDMwLjgyODMgMjIuNzUwNCAzMC4xNTY1IDI0LjIyMjNDMjkuNjQ3NyAyNC41Mzk4IDI5LjQ2ODggMjQuNjIzMSAyOC44NjA2IDI0LjY0NjlDMjguNjQ5OSAyNC42NTQ4IDI4LjQzNTIgMjQuNjU0OCAyOC4yMjQ1IDI0LjY1NDhDMjUuNzE2MSAyNC42NDI5IDIzLjE3OTkgMjQuNjMxIDIwLjczOTEgMjQuMDM5OEMxOC4yOTgyIDIzLjQ0ODcgMTYuNDM3OCAyMi41ODc3IDE1LjEzMzkgMjAuNDQ1MkMxMy43NTg1IDE4LjE4NzYgMTQuMzUwOCAxMy42ODQzIDE1LjQ3MTggMTEuNTEwMUMxNi4yOTg3IDkuOTE1MDkgMTguNDE3NSA3Ljk5MDggMTkuOTg3NyA3LjExNzkyQzIzLjM3MDcgNS4yMjkzMyAyNS45NDY3IDMuOTIwMDEgMjkuNzk0NyAzLjc4OTA4QzMwLjQ3ODUgMy43NjUyOCAzMS4xNjIyIDMuNzc3MTggMzEuODQ2IDMuODQwNjZDMzEuOTU3MyAzLjg2MDUgMzEuOTg5MSAzLjY3Nzk5IDMxLjkyMTUgMy41OTA3QzMxLjg4NTcgMy41NDMwOSAzMS43MTA4IDMuNDI0MDYgMzEuNTYzNyAzLjM0MDc0QzMwLjk2NzUgMy4wMDM0OSAzMC4yMzYgMi43Mzc2NiAyOS44NDI1IDIuNzEzODZDMjUuOTg2NCAyLjQxMjMyIDIyLjAxOTEgMi4zNzI2NCAxOC4zNDk5IDMuNjAyNkMxNC42ODA3IDQuODMyNTcgMTEuMzI1NiA3LjUyNjU4IDEwLjE4ODcgMTEuMjIwNEM5LjMwMjE2IDE0LjA5NyA5Ljg2NjY1IDE3LjMyNjYgMTEuNDI4OSAxOS45MDE2QzEyLjk5MTIgMjIuNDc2NiAxNS40ODc3IDI0LjQyMDcgMTguMjYyNSAyNS41OTkxQzIxLjAzNzIgMjYuNzc3NSAyNC40Njc5IDI3LjU0NzIgMjguNzczMSAyNi41NzEyQzI1Ljg1NTIgMzEuMzY4IDIxLjg5MTkgMzUuODMxNiAxNy41ODY3IDM5LjQ0NjFDMTMuNzUwNSAzNi4zMDM4IDguNDAzNzUgMzUuMDg5NyAzLjU4NTcxIDM2LjI2ODFDMi43NjY4IDM2LjQ2NjQgMS45NTE4NyAzNi43NDAyIDEuMjcyMDkgMzcuMjM2MkMwLjU5MjMxOCAzNy43MzIxIDAuMDcxNTU2MyAzOC40NzggMC4wMTE5MjcgMzkuMzE1MkMtMC4wODc0NTUgNDAuNzIzNyAwLjUwODgzNyA0Mi41ODg1IDEuNjczNiA0My4zODk5QzQuMzA5MjEgNDUuMTk5MiA3LjkzMDY5IDQ2LjM2MTcgMTEuMTI2OCA0Ni41MDg1QzE0LjMyMjkgNDYuNjU1MyAxOC43MDc3IDQ1LjY1NTQgMjEuMzM1MyA0My44MzgzQzIzLjk2NyA0NS4zNTc5IDI1LjU0OTEgNDYuMTM5NSAyOC4yODgxIDQ3LjQ0ODhDMzEuMDI3MSA0OC43NjIxIDMzLjk2MDggNDkuNzYxOSAzNi45OTQgNDkuOTQwNUM0MC4wMjcxIDUwLjExOSA0My4xNzU2IDQ5LjQxNjggNDUuNjA4NCA0Ny41OTk2QzQ4LjA0MTMgNDUuNzgyNCA0OS42NDczIDQyLjc2NyA0OS4zOTI5IDM5Ljc0NzdDNDkuMTE4NiAzNi41MTggNDYuNTgyNCAzNC4wODk4IDQzLjQyNiAzMy4zMjhDNDQuOTU2NSAzNC43MzI2IDQ2LjIzMjUgMzYuNTE0IDQ2LjYxMDIgMzguNTUzNEM0Ni45ODc4IDQwLjU5MjggNDYuMzE2IDQyLjkwMTkgNDQuNjIyNiA0NC4xMDQxQzQzLjEwNCA0NS4xODMzIDM5Ljc2NDggNDUuNjExOCAzNy45MDAzIDQ1LjUwODZDMzIuMjk1MiA0NS4xOTUyIDI4Ljg1NjYgNDMuODcgMjMuNjY4OCA0MS43MzU0QzI5LjE0NjggMzcuNjQwOSAzMy4yNjEyIDMyLjcxMzEgMzYuMTg3IDI1LjI1NzlDNDUuMzAyMyAyMy41MjggNTEuMTczOCAxOC44NjYxIDU2Ljc4NjkgMTEuNDk0MkM1Ny42MDE5IDEwLjE0MTIgNTguMzkyOSA4LjkzMTEyIDU4Ljg1OCA3LjQxOTQ2QzU5LjMyMzIgNS45MTE3NiA1OS4zOTQ3IDQuMjIxNTUgNTguNzI2OSAyLjc5MzIxSDU4LjcyMjlaTTkuMDk1NDUgNDEuNTIxMkM3LjAwODQzIDQxLjQ5NzQgNC45MjE0IDQxLjA5NjYgMi45ODU0NCA0MC4zMjNDMi40OTI1IDQwLjEyNDYgMS45MTIxMSAzOS42NjQzIDIuMTU0NiAzOS4xOTIyQzIuMjgxODEgMzguOTQyMiAyLjU4Mzk0IDM4Ljg1MSAyLjg1ODIzIDM4Ljc5MTVDNC45MTM0NSAzOC4zMzEyIDcuMDUyMTUgMzguMjQgOS4xNDMxNSAzOC41MDU4QzEwLjIwMDYgMzguNjQwNyAxMS4yNTAxIDM4Ljg2NjggMTIuMjY3NyAzOS4xODAzQzEzLjA4NjYgMzkuNDM0MiAxNC42MDEyIDM5Ljc3MTUgMTUuMTQxOSA0MC40NDZDMTMuNjYzIDQxLjQ3NzUgMTAuODQ0NiA0MS41MzcxIDkuMDk5NDIgNDEuNTE3Mkw5LjA5NTQ1IDQxLjUyMTJaTTU0LjQ3NzMgMy4zNDA3NEM1NS4yOTYyIDMuMzE2OTMgNTYuMDUxNSAzLjUyNzIyIDU2LjU3MjMgNC4yMjE1NUM1Ni44OTAzIDQuNjQ2MDkgNTcuMDM3NCA1LjE4MTcyIDU3LjAyMTUgNS43MTMzOEM1Ni45OTc2IDYuNzcyNzQgNTYuNDcyOSA3LjY4MTMyIDU1LjkxNjMgOC41MzgzM0M1My45MzY2IDExLjYwMTMgNTEuNDMyMiAxNC4yNjc2IDQ4LjU5NzggMTYuNTQ5QzQ3LjQ4NDggMTcuNDQ1NiA0Ni4zMjc5IDE4LjI4NjggNDUuMTI3NCAxOS4wNjA1QzQzLjcyMDIgMTkuOTY1MSA0Mi4wNzQ0IDIwLjg0MTkgNDAuMzgwOSAyMS42MjM2QzM4LjYwNCAyMi40NDg4IDM4Ljc1MTEgMjIuNDA1MiAzNi44OTQ2IDIzLjEwMzVDNDIuNjU4OCAxMy43ODc1IDQ4LjA1MzIgMy4zMjg4NCA1NC40NzMzIDMuMzQwNzRINTQuNDc3M1oiIGZpbGw9IiM3RDAwMDMiPjwvcGF0aD48cGF0aCBkPSJNMTkxLjUyOSAzOS4zNjI4QzE4Ni40MzMgNDcuMDIwMyAxNzcuMzc3IDQ3LjAxNjMgMTc5LjE1NCAzOC44NzA4QzE3OS4xNTQgMzguODcwOCAxODUuNjEgMzYuNjk2NiAxODkuMDQ1IDM0LjQxNTJDMTkzLjY1NiAzMC43ODQ4IDE5NC40OTUgMjcuNjkgMTkwLjE4OSAyNS4zMzMzQzE4Ny41NSAyNC4xNTA5IDE4NC43NzUgMjQuNTA0IDE4MS44NzcgMjYuMjE4MUMxNzkuMjg5IDI4LjI1NzQgMTc3LjQ1MyAzMS4zMTI1IDE3Ni4xMzMgMzUuMDU0QzE3Ni4wNDUgMzUuMTY1MSAxNzUuOTcgMzUuMjkyIDE3NS44OTggMzUuNDExQzE3My44ODcgMzguODIzMiAxNzEuMjk1IDQxLjg4NjIgMTY4LjI1OCA0NC40MzM0QzE2Ny43MzcgNDQuODY5OSAxNjYuOTUgNDUuMjk4NCAxNjYuNDMzIDQ0Ljg1NEMxNjYuMTE5IDQ0LjU4NDIgMTY2LjA4NyA0NC4xMTYgMTY2LjExNSA0My43MDc0QzE2Ni4xOTUgNDIuNTgwNSAxNjYuNjI0IDQxLjM5NDIgMTY3LjIxNiA0MC40MzQxQzE2OS4zNDMgMzYuOTc4MyAxNzEuNDY2IDMzLjUxODUgMTczLjU5MyAzMC4wNjI3QzE3My45NDYgMjkuNDkxNCAxNzQuMzA4IDI4Ljg3NjQgMTc0LjMgMjguMjA1OEMxNzQuMjg4IDI3LjE1MDUgMTczLjM5IDI2LjM0NSAxNzIuNTYzIDI1LjY4MjRDMTcyLjE1NCAyNS4zNTcxIDE3MS42OTYgMjUuMDExOSAxNzEuMTc2IDI1LjAyNzhDMTcwLjQxNiAyNS4wNTE2IDE2OS45MTYgMjUuNzg5NiAxNjkuNTE0IDI2LjQzMjNDMTY4LjMzMyAyOC4zMjA5IDE2Ni42MzIgMjkuODA0OCAxNjUuMzIgMzEuNjA2MUMxNjMuMjM3IDM0LjQ2MjggMTYwLjgyNCAzNy4wMSAxNTguNDg3IDM5LjY2NDNDMTU2LjczIDQxLjY2MDEgMTU0LjY0MiA0My4zNzAxIDE1Mi4zNDEgNDQuNzAzMkMxNTIuMjQxIDQ0Ljc2MjcgMTUyLjEyMiA0NC44MjIzIDE1Mi4wMTUgNDQuNzc0NkMxNTEuODQ4IDQ0LjcwNzIgMTUxLjg2IDQ0LjQ2NTIgMTUxLjkxMSA0NC4yOTA2QzE1Mi4xNzggNDMuMzMwNCAxNTIuNjM5IDQyLjQwOTkgMTUzLjAzMiA0MS40OTM0QzE1NC43MjYgMzcuNTQ1NiAxNTguMTA5IDM0LjYxMzYgMTYwLjYzMyAzMS4xMzc5QzE2MS4xMjYgMzAuNDU5NSAxNjEuNjA3IDI5LjY5MzcgMTYxLjU3OSAyOC44NTI2QzE2MS41NTIgMjguMDI3MyAxNjEuMDMxIDI3LjMwOTIgMTYwLjQ5NCAyNi42ODIzQzE1OS43NzkgMjUuODQ1MSAxNTguOTg3IDI1LjA3MTQgMTU4LjEzMyAyNC4zNzMxQzE1Ny44OTQgMjQuMTc0NyAxNTcuNTg4IDIzLjk3MjQgMTU3LjI5NCAyNC4wNzE2QzE1Ny4wNzUgMjQuMTQ3IDE1Ni45NDQgMjQuMzY1MiAxNTYuODMzIDI0LjU2NzVDMTU2LjM3NiAyNS4zOTY4IDE1Ni4wMSAyNi4xNTA2IDE1NS40OTMgMjYuOTQwMkMxNTIuMTk0IDMxLjk4MyAxNDguNTI1IDM2Ljc5OTcgMTQ0LjM3NCA0MS4xNjgxQzE0My40MDQgNDIuMTg3NyAxNDIuNDAzIDQzLjE5MTYgMTQxLjIzOCA0My45ODExQzE0MC4wNzcgNDQuNzcwNyAxMzguNzM3IDQ1LjU0ODMgMTM3LjMzNCA0NS42MjM3QzEzNy4xNTUgNDUuNjIzNyAxMzYuOTc2IDQ1LjYxNTggMTM2LjgwMSA0NS41OTU5QzEzMy43MTcgNDUuMjU4NyAxMzIuNDM3IDQwLjE4NDEgMTMyLjA5MSAzMy40NTlDMTM4LjIxMyAzMy4yNjA2IDE0Mi42MTMgMjkuODE2NyAxNDUuOTQ1IDI0LjM2OTFDMTQ5LjA4NSAxOC45Mzc1IDE0OS40MTUgMTIuODU5MSAxNDUuOTg0IDcuOTM1MjVDMTQ5LjA2NSA1LjkwNzc5IDE1MS42OTMgNS42MjIxMiAxNTMuNTQxIDUuNzM3MThDMTU1LjM1OCA1Ljg2ODExIDE1Ny4wNzEgNy42NDU2MSAxNTcuMzQ2IDkuMzY3NTZDMTU3LjQzMyA5LjkxMTEyIDE1OC4yMjQgOS45MDcxNiAxNTguMzI4IDkuMzY3NTZDMTU5LjM1MyA0LjExNDQyIDE1NS4zMjYgMi4yOTMyOSAxNTIuMTM0IDIuMzQ4ODNDMTQ4Ljc4MyAyLjQwNDM4IDE0NS44MzMgMy4zMTY5MyAxNDMuMDI3IDQuNzA1NkMxNDAuMjg4IDIuMzI1MDMgMTM2LjQ2NCAwLjY0Mjc1NCAxMzEuNTM4IDAuMTc0NTc0QzEyNC4xMDggLTAuNDA4NjY3IDExOS4xNjcgMC40ODgwMTcgMTEzLjU1OCA0LjIzNzQyQzEwOC45ODYgNy4zMDQ0IDEwNi41MDYgMTEuMjE2NSAxMDUuNjM5IDE0LjcxMkMxMDUuNjE1IDE0LjcxMiAxMDUuNTk1IDE0LjcwOCAxMDUuNTcyIDE0LjcwNEM5OC4zNDQ1IDE0Ljg4NjUgOTIuNDY1MSAxOS45MjE0IDkwLjA5NTggMjYuNDk5OEM4Ni41NjE4IDM3LjU4NTMgOTIuOTg5OCA0Ny41MDgzIDEwMi45MTIgNDcuNTA4M0MxMTIuNTA4IDQ3LjU3MTggMTIwLjE5MyA0MS40ODE1IDEyNC44NDggMzIuMDA2OEMxMjUuNjYzIDMyLjQwNzYgMTI2LjU0OSAzMi43NjA3IDEyNy40OTUgMzMuMDU4MkMxMjcuNzgyIDMzLjExMzggMTI4LjA2OCAzMy4xNjU0IDEyOC4zNSAzMy4yMTNDMTI4LjI5NCAzMy43MDg5IDEyOC4yMjMgMzQuMjIwOCAxMjguMTM5IDM0Ljc0ODVDMTI2LjgyMyA0My43MTEzIDEzMS42OTcgNDcuMjc0MiAxMzYuNzk3IDQ3LjYzMTNDMTM3LjIzNSA0Ny42MzEzIDEzNy42OCA0Ny41OTE3IDEzOC4xMjUgNDcuNTIwMkwxMzguMTQ1IDQ3LjU2NzhDMTM4LjMzMiA0Ny41MTYzIDEzOC41MTUgNDcuNDYwNyAxMzguNzAyIDQ3LjQwNTJDMTQwLjU1IDQ2Ljk4ODYgMTQyLjQxMSA0Ni4wNDAzIDE0NC4wMjggNDQuOTI5NEMxNDUuMDc0IDQ0LjIzNSAxNDYuMDQ4IDQzLjQzNzUgMTQ2LjkyMiA0Mi41NDA5QzE0Ny40NTkgNDIuMDA1MiAxNDcuOSA0MS40OTM0IDE0OC4yMjYgNDEuMDQ1MUMxNDguMzMgNDIuMDY0OCAxNDguMzczIDQyLjk3MzMgMTQ4LjUxMyA0My45ODUxQzE0OC43NzEgNDUuODM4IDE1MC42MzUgNDcuMzEzOSAxNTIuNSA0Ny4xNDMzQzE1My43OCA0Ny4wMjQzIDE1NC44OTcgNDYuMjU4NSAxNTUuOTExIDQ1LjQ2OUMxNTguNzA5IDQzLjI5ODcgMTYxLjIzIDQwLjc5MTEgMTYzLjc0MiAzOC4yOTU1QzE2My4yNDkgMzkuNjYwNCAxNjIuODU1IDQxLjA5MjcgMTYyLjkzOSA0Mi41NDA5QzE2My4wMjIgNDMuOTg5MSAxNjMuNjU0IDQ1LjQ2NSAxNjQuODU1IDQ2LjI3ODRDMTY2LjA3OSA0Ny4xMTE2IDE2Ny43MjkgNDcuMTM1NCAxNjkuMTIgNDYuNjIzNkMxNzAuNTEyIDQ2LjExMTcgMTcxLjY3MyA0NS4xMjM4IDE3Mi42ODIgNDQuMDM2N0MxNzMuNjc2IDQyLjk2OTQgMTc0LjU0NyA0MS43OTEgMTc1LjU0OSA0MC43MzU2TDE3NS45MTggNDIuMTQ0MUMxNzYuNDYzIDQ0LjczODkgMTc4LjI4IDQ3LjYxMTUgMTgxLjM0NCA0Ny42MzEzQzE4Ni44OTQgNDcuNjE5NCAxODkuNTc3IDQ0LjA0ODYgMTkyLjI0MSA0MS4zMTA5QzE5Mi42MjIgNDAuOTE4MSAxOTIuODYxIDQwLjQxNDIgMTkyLjkxMyAzOS44NzA3QzE5Mi45ODggMzkuMDg5IDE5MS45NjYgMzguNzI0IDE5MS41MzMgMzkuMzc4N0wxOTEuNTI5IDM5LjM2MjhaTTE4OC4wNjMgMjcuNjUwNEMxODkuNTE4IDI3LjQwNDQgMTkwLjgyOSAyOC4wNjcgMTkwLjU2NyAyOS4yMzc0QzE5MC40MDQgMjkuOTYzNSAxODkuODYgMzAuNTQ2NyAxODkuMzA3IDMxLjA0MjdDMTg2LjkwNiAzMy4xOTcxIDE4Mi40MjYgMzUuOTM0OCAxNzkuOTc3IDM2LjM3OTFDMTgxLjA5IDMwLjkwNzggMTg0Ljg4NiAyOC4wODY4IDE4OC4wNjcgMjcuNjQ2NEwxODguMDYzIDI3LjY1MDRaTTEwOC43NCAxOS41NzIzQzEwOC44IDE5LjA2ODQgMTA4LjkyMyAxOC41MzI4IDEwOS4xMDYgMTcuOTc3M0MxMTAuNTQ1IDE4LjM1ODIgMTExLjYyMiAxOS42Njc1IDExMS42NTQgMjEuMjE4OUMxMTEuNjYyIDIxLjY5ODkgMTExLjY0NiAyMi4xNTkyIDExMS42MDIgMjIuNjA3NUMxMTEuNDkxIDIyLjYwMzYgMTExLjM3OSAyMi41OTU2IDExMS4yNjggMjIuNTg3N0MxMDkuNzIyIDIyLjQ4MDYgMTA4LjU2MSAyMS4xMTE3IDEwOC43NCAxOS41NzIzWk0xMjMuMzQ1IDIyLjUzNjFDMTIyLjM2MyAyMi41OTk2IDEyMS40NDEgMjIuOTYwNiAxMjAuNjQ2IDIzLjYwNzRDMTE5LjQ4OSAyNS4wMTE5IDExOS40NDEgMjYuNTU1MyAxMjAuMjA5IDI4LjAxMTRDMTE2LjAxOSAzNS44MDc4IDExMy40NzggNDMuMTkxNiAxMDguMzMgNDQuNjU5NkMxMDIuNjc4IDQ2LjI3MDQgOTcuNDg1OSA0Mi40NDk2IDk2LjIwOTggMzguODAzNEM5NS4xMDA3IDM1LjYzMzIgOTQuODM4MyAzMy4yMDExIDk2LjE2MjEgMjguNzMzNUM5Ni42MzEyIDI3LjE0NjUgMTAwLjEyOSAyMC43NDY3IDEwNS4zMDkgMTguMjk0N0MxMDUuNDQ0IDE5LjkwNTYgMTA1Ljk4OSAyMS4yNzA0IDEwNi44NzUgMjIuMTk0OUMxMDcuODM0IDIzLjM3MzMgMTA5LjMgMjQuMTYyOCAxMTEuMjY4IDI0LjM2MTJDMTEwLjIxOSAyNy45NjM4IDEwNy4wNzQgMzAuMTY5OCAxMDIuMjI4IDMwLjYzMDFDMTAxLjg3OSAzMC42NjE4IDEwMS43NjcgMzEuMTIyIDEwMi4wNjEgMzEuMzEyNUMxMDcuMzI5IDM0LjcxNjcgMTE0LjA5NSAzMi4xMjk4IDExNC44NTggMjUuMDgzM0MxMTQuODg2IDI0Ljc2MTkgMTE0Ljg5OCAyNC40NDg1IDExNC45MDYgMjQuMTQzQzExNi4xOTQgMjMuODg5MSAxMTcuNjE3IDIzLjY3NDggMTE5LjE3MSAyMy4wMjgxQzEyOC4xNjcgMTguNTk2MyAxMjYuMTQ0IDEyLjgxMTUgMTI1LjMzMyAxMC4yMDA4QzEyNS4yODUgMTAuMDUgMTI1LjA4MiAxMC4wMzAyIDEyNS4wMDMgMTAuMTY5QzEyMy4wNTEgMTcuMTQ4MSAxMTguMzQ0IDIxLjE3MTIgMTE0LjgxNCAyMi4yMzg1QzExNC40MjUgMTkuMTQzOCAxMTIuODE5IDE3LjAxNzEgMTEwLjA2NCAxNS43OTkxQzExMy4wMjEgMTAuMzE1OCAxMjAuNDYzIDMuNzM3NSAxMjkuMDM4IDIuMTU0NDJDMTI5Ljg0NSAyLjAwMzY1IDEzMC42NjggMS45NDgxIDEzMS40ODYgMi4wMDc2MkMxMzUuMzgyIDIuMjgxMzggMTM4LjQ5MSAzLjc4OTA4IDE0MC41NyA2LjAwMzAxQzEzOS42ODMgNi41MDI5MyAxMzguODA1IDcuMDIyNjkgMTM3LjkyMiA3LjUzMDU1QzEzMi4xMTEgMTAuODMxNiAxMjcuMzkyIDE2LjA4ODcgMTIzLjM0NSAyMi41MzYxWk0xMjUuODg1IDI5LjY5NzdDMTI2LjA1NiAyOS4yODkgMTI2LjIyMyAyOC44NzI0IDEyNi4zODYgMjguNDUxOEMxMjYuNzE2IDI3LjgyMSAxMjcuMDU4IDI3LjIwMiAxMjcuNDEyIDI2LjU4NzFDMTI4LjA2IDI3LjU4NjkgMTI4LjM3NCAyOC43MzM1IDEyOC40NjUgMzAuMDM4OUMxMjcuNTk1IDMwLjA2MjcgMTI2LjczNiAyOS45NDc2IDEyNS44ODkgMjkuNjk3N0gxMjUuODg1Wk0xMzEuMjI0IDI4Ljg0NDZDMTMwLjQxNyAyNy4xNTA1IDEyOS44NTcgMjYuMjE4MSAxMjguODUxIDI1LjIxNDNDMTMyLjk0MSAxOC42MDAyIDEzNy45MDcgMTMuMjc1NyAxNDIuODk2IDkuODE5ODdDMTQ0LjQxNCAxMy40NTgyIDE0My43MjYgMTcuMzkwMSAxNDAuNzAxIDIxLjU1MjFDMTM3LjQ5MyAyNS43MyAxMzQuNDIgMjguMzI4OCAxMzEuNDc1IDI5LjQzMThDMTMxLjM5OSAyOS4yMzM1IDEzMS4zMTYgMjkuMDM1MSAxMzEuMjI0IDI4Ljg0NDZaIiBmaWxsPSIjN0QwMDAzIj48L3BhdGg+PC9nPjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDBfMjIzXzIwIj48cmVjdCB3aWR0aD0iMTkzIiBoZWlnaHQ9IjUwIiBmaWxsPSJ3aGl0ZSI+PC9yZWN0PjwvY2xpcFBhdGg+PC9kZWZzPjwvc3ZnPg==" alt="Logo La Rue">
@@ -2260,7 +2316,7 @@ Non giudicare chi ha scritto il testo. Correggi il testo.</pre></div>
 </article>
 
 <article class="node has-tracker" data-title="Instagram" data-group="Il cliente" data-topic="cliente" data-list="servizi" data-list-label="Instagram" data-list-sub="feed, reel, storie">
-<div class="scene ml-scene"><h2><img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjRTQ0MDVGIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+SW5zdGFncmFtPC90aXRsZT48cGF0aCBkPSJNNy4wMzAxLjA4NGMtMS4yNzY4LjA2MDItMi4xNDg3LjI2NC0yLjkxMS41NjM0LS43ODg4LjMwNzUtMS40NTc1LjcyLTIuMTIyOCAxLjM4NzctLjY2NTIuNjY3Ny0xLjA3NSAxLjMzNjgtMS4zODAyIDIuMTI3LS4yOTU0Ljc2MzgtLjQ5NTYgMS42MzY1LS41NTIgMi45MTQtLjA1NjQgMS4yNzc1LS4wNjg5IDEuNjg4Mi0uMDYyNiA0Ljk0Ny4wMDYyIDMuMjU4Ni4wMjA2IDMuNjY3MS4wODI1IDQuOTQ3My4wNjEgMS4yNzY1LjI2NCAyLjE0ODIuNTYzNSAyLjkxMDcuMzA4Ljc4ODkuNzIgMS40NTczIDEuMzg4IDIuMTIyOC42Njc5LjY2NTUgMS4zMzY1IDEuMDc0MyAyLjEyODUgMS4zOC43NjMyLjI5NSAxLjYzNjEuNDk2MSAyLjkxMzQuNTUyIDEuMjc3My4wNTYgMS42ODg0LjA2OSA0Ljk0NjIuMDYyNyAzLjI1NzgtLjAwNjIgMy42NjgtLjAyMDcgNC45NDc4LS4wODE0IDEuMjgtLjA2MDcgMi4xNDctLjI2NTIgMi45MDk4LS41NjMzLjc4ODktLjMwODYgMS40NTc4LS43MiAyLjEyMjgtMS4zODgxLjY2NS0uNjY4MiAxLjA3NDUtMS4zMzc4IDEuMzc5NS0yLjEyODQuMjk1Ny0uNzYzMi40OTY2LTEuNjM2LjU1Mi0yLjkxMjQuMDU2LTEuMjgwOS4wNjkyLTEuNjg5OC4wNjMtNC45NDgtLjAwNjMtMy4yNTgzLS4wMjEtMy42NjY4LS4wODE3LTQuOTQ2NS0uMDYwNy0xLjI3OTctLjI2NC0yLjE0ODctLjU2MzMtMi45MTE3LS4zMDg0LS43ODg5LS43Mi0xLjQ1NjgtMS4zODc2LTIuMTIyOEMyMS4yOTgyIDEuMzMgMjAuNjI4LjkyMDggMTkuODM3OC42MTY1IDE5LjA3NC4zMjEgMTguMjAxNy4xMTk3IDE2LjkyNDQuMDY0NSAxNS42NDcxLjAwOTMgMTUuMjM2LS4wMDUgMTEuOTc3LjAwMTQgOC43MTguMDA3NiA4LjMxLjAyMTUgNy4wMzAxLjA4MzltLjE0MDIgMjEuNjkzMmMtMS4xNy0uMDUwOS0xLjgwNTMtLjI0NTMtMi4yMjg3LS40MDgtLjU2MDYtLjIxNi0uOTYtLjQ3NzEtMS4zODE5LS44OTUtLjQyMi0uNDE3OC0uNjgxMS0uODE4Ni0uOS0xLjM3OC0uMTY0NC0uNDIzNC0uMzYyNC0xLjA1OC0uNDE3MS0yLjIyOC0uMDU5NS0xLjI2NDUtLjA3Mi0xLjY0NDItLjA3OS00Ljg0OC0uMDA3LTMuMjAzNy4wMDUzLTMuNTgzLjA2MDctNC44NDguMDUtMS4xNjkuMjQ1Ni0xLjgwNS40MDgtMi4yMjgyLjIxNi0uNTYxMy40NzYyLS45Ni44OTUtMS4zODE2LjQxODgtLjQyMTcuODE4NC0uNjgxNCAxLjM3ODMtLjkwMDMuNDIzLS4xNjUxIDEuMDU3NS0uMzYxNCAyLjIyNy0uNDE3MSAxLjI2NTUtLjA2IDEuNjQ0Ny0uMDcyIDQuODQ4LS4wNzkgMy4yMDMzLS4wMDcgMy41ODM1LjAwNSA0Ljg0OTUuMDYwOCAxLjE2OS4wNTA4IDEuODA1My4yNDQ1IDIuMjI4LjQwOC41NjA4LjIxNi45Ni40NzU0IDEuMzgxNi44OTUuNDIxNy40MTk0LjY4MTYuODE3Ni45MDA1IDEuMzc4Ny4xNjUzLjQyMTcuMzYxNyAxLjA1Ni40MTY5IDIuMjI2My4wNjAyIDEuMjY1NS4wNzM5IDEuNjQ1LjA3OTYgNC44NDguMDA1OCAzLjIwMy0uMDA1NSAzLjU4MzQtLjA2MSA0Ljg0OC0uMDUxIDEuMTctLjI0NSAxLjgwNTUtLjQwOCAyLjIyOTQtLjIxNi41NjA0LS40NzYzLjk2LS44OTU0IDEuMzgxNC0uNDE5LjQyMTUtLjgxODEuNjgxMS0xLjM3ODMuOS0uNDIyNC4xNjQ5LTEuMDU3Ny4zNjE3LTIuMjI2Mi40MTc0LTEuMjY1Ni4wNTk1LTEuNjQ0OC4wNzItNC44NDkzLjA3OS0zLjIwNDUuMDA3LTMuNTgyNS0uMDA2LTQuODQ4LS4wNjA4TTE2Ljk1MyA1LjU4NjRBMS40NCAxLjQ0IDAgMSAwIDE4LjM5IDQuMTQ0YTEuNDQgMS40NCAwIDAgMC0xLjQzNyAxLjQ0MjRNNS44Mzg1IDEyLjAxMmMuMDA2NyAzLjQwMzIgMi43NzA2IDYuMTU1NyA2LjE3MyA2LjE0OTMgMy40MDI2LS4wMDY1IDYuMTU3LTIuNzcwMSA2LjE1MDYtNi4xNzMzLS4wMDY1LTMuNDAzMi0yLjc3MS02LjE1NjUtNi4xNzQtNi4xNDk4LTMuNDAzLjAwNjctNi4xNTYgMi43NzEtNi4xNDk2IDYuMTczOE04IDEyLjAwNzdhNCA0IDAgMSAxIDQuMDA4IDMuOTkyMUEzLjk5OTYgMy45OTk2IDAgMCAxIDggMTIuMDA3NyIvPjwvc3ZnPg==" alt="" class="lr-h-ico">Instagram</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><span class="rt r-str">Strategia</span><i></i><b>Guardano</b><span class="rt r-acc w">Account</span><span class="rt r-dc w">Direzione creativa</span><span class="rt r-des w">Designer</span><span class="rt r-pro w">Foto e video</span><span class="rt r-adv w">ADV</span></div><h2><img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjRTQ0MDVGIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+SW5zdGFncmFtPC90aXRsZT48cGF0aCBkPSJNNy4wMzAxLjA4NGMtMS4yNzY4LjA2MDItMi4xNDg3LjI2NC0yLjkxMS41NjM0LS43ODg4LjMwNzUtMS40NTc1LjcyLTIuMTIyOCAxLjM4NzctLjY2NTIuNjY3Ny0xLjA3NSAxLjMzNjgtMS4zODAyIDIuMTI3LS4yOTU0Ljc2MzgtLjQ5NTYgMS42MzY1LS41NTIgMi45MTQtLjA1NjQgMS4yNzc1LS4wNjg5IDEuNjg4Mi0uMDYyNiA0Ljk0Ny4wMDYyIDMuMjU4Ni4wMjA2IDMuNjY3MS4wODI1IDQuOTQ3My4wNjEgMS4yNzY1LjI2NCAyLjE0ODIuNTYzNSAyLjkxMDcuMzA4Ljc4ODkuNzIgMS40NTczIDEuMzg4IDIuMTIyOC42Njc5LjY2NTUgMS4zMzY1IDEuMDc0MyAyLjEyODUgMS4zOC43NjMyLjI5NSAxLjYzNjEuNDk2MSAyLjkxMzQuNTUyIDEuMjc3My4wNTYgMS42ODg0LjA2OSA0Ljk0NjIuMDYyNyAzLjI1NzgtLjAwNjIgMy42NjgtLjAyMDcgNC45NDc4LS4wODE0IDEuMjgtLjA2MDcgMi4xNDctLjI2NTIgMi45MDk4LS41NjMzLjc4ODktLjMwODYgMS40NTc4LS43MiAyLjEyMjgtMS4zODgxLjY2NS0uNjY4MiAxLjA3NDUtMS4zMzc4IDEuMzc5NS0yLjEyODQuMjk1Ny0uNzYzMi40OTY2LTEuNjM2LjU1Mi0yLjkxMjQuMDU2LTEuMjgwOS4wNjkyLTEuNjg5OC4wNjMtNC45NDgtLjAwNjMtMy4yNTgzLS4wMjEtMy42NjY4LS4wODE3LTQuOTQ2NS0uMDYwNy0xLjI3OTctLjI2NC0yLjE0ODctLjU2MzMtMi45MTE3LS4zMDg0LS43ODg5LS43Mi0xLjQ1NjgtMS4zODc2LTIuMTIyOEMyMS4yOTgyIDEuMzMgMjAuNjI4LjkyMDggMTkuODM3OC42MTY1IDE5LjA3NC4zMjEgMTguMjAxNy4xMTk3IDE2LjkyNDQuMDY0NSAxNS42NDcxLjAwOTMgMTUuMjM2LS4wMDUgMTEuOTc3LjAwMTQgOC43MTguMDA3NiA4LjMxLjAyMTUgNy4wMzAxLjA4MzltLjE0MDIgMjEuNjkzMmMtMS4xNy0uMDUwOS0xLjgwNTMtLjI0NTMtMi4yMjg3LS40MDgtLjU2MDYtLjIxNi0uOTYtLjQ3NzEtMS4zODE5LS44OTUtLjQyMi0uNDE3OC0uNjgxMS0uODE4Ni0uOS0xLjM3OC0uMTY0NC0uNDIzNC0uMzYyNC0xLjA1OC0uNDE3MS0yLjIyOC0uMDU5NS0xLjI2NDUtLjA3Mi0xLjY0NDItLjA3OS00Ljg0OC0uMDA3LTMuMjAzNy4wMDUzLTMuNTgzLjA2MDctNC44NDguMDUtMS4xNjkuMjQ1Ni0xLjgwNS40MDgtMi4yMjgyLjIxNi0uNTYxMy40NzYyLS45Ni44OTUtMS4zODE2LjQxODgtLjQyMTcuODE4NC0uNjgxNCAxLjM3ODMtLjkwMDMuNDIzLS4xNjUxIDEuMDU3NS0uMzYxNCAyLjIyNy0uNDE3MSAxLjI2NTUtLjA2IDEuNjQ0Ny0uMDcyIDQuODQ4LS4wNzkgMy4yMDMzLS4wMDcgMy41ODM1LjAwNSA0Ljg0OTUuMDYwOCAxLjE2OS4wNTA4IDEuODA1My4yNDQ1IDIuMjI4LjQwOC41NjA4LjIxNi45Ni40NzU0IDEuMzgxNi44OTUuNDIxNy40MTk0LjY4MTYuODE3Ni45MDA1IDEuMzc4Ny4xNjUzLjQyMTcuMzYxNyAxLjA1Ni40MTY5IDIuMjI2My4wNjAyIDEuMjY1NS4wNzM5IDEuNjQ1LjA3OTYgNC44NDguMDA1OCAzLjIwMy0uMDA1NSAzLjU4MzQtLjA2MSA0Ljg0OC0uMDUxIDEuMTctLjI0NSAxLjgwNTUtLjQwOCAyLjIyOTQtLjIxNi41NjA0LS40NzYzLjk2LS44OTU0IDEuMzgxNC0uNDE5LjQyMTUtLjgxODEuNjgxMS0xLjM3ODMuOS0uNDIyNC4xNjQ5LTEuMDU3Ny4zNjE3LTIuMjI2Mi40MTc0LTEuMjY1Ni4wNTk1LTEuNjQ0OC4wNzItNC44NDkzLjA3OS0zLjIwNDUuMDA3LTMuNTgyNS0uMDA2LTQuODQ4LS4wNjA4TTE2Ljk1MyA1LjU4NjRBMS40NCAxLjQ0IDAgMSAwIDE4LjM5IDQuMTQ0YTEuNDQgMS40NCAwIDAgMC0xLjQzNyAxLjQ0MjRNNS44Mzg1IDEyLjAxMmMuMDA2NyAzLjQwMzIgMi43NzA2IDYuMTU1NyA2LjE3MyA2LjE0OTMgMy40MDI2LS4wMDY1IDYuMTU3LTIuNzcwMSA2LjE1MDYtNi4xNzMzLS4wMDY1LTMuNDAzMi0yLjc3MS02LjE1NjUtNi4xNzQtNi4xNDk4LTMuNDAzLjAwNjctNi4xNTYgMi43NzEtNi4xNDk2IDYuMTczOE04IDEyLjAwNzdhNCA0IDAgMSAxIDQuMDA4IDMuOTkyMUEzLjk5OTYgMy45OTk2IDAgMCAxIDggMTIuMDA3NyIvPjwvc3ZnPg==" alt="" class="lr-h-ico">Instagram</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">Ventiquattro contenuti al mese tra Instagram e TikTok. Qui il progetto serve soprattutto per le indicazioni del PED e per le caption.</p>
 <dl class="ml-dl">
@@ -2279,7 +2335,7 @@ Non giudicare chi ha scritto il testo. Correggi il testo.</pre></div>
 </article>
 
 <article class="node has-tracker" data-title="TikTok" data-group="Il cliente" data-topic="cliente" data-list="servizi" data-list-label="TikTok" data-list-sub="video 9:16">
-<div class="scene ml-scene"><h2><img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMTExMTExIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VGlrVG9rPC90aXRsZT48cGF0aCBkPSJNMTIuNTI1LjAyYzEuMzEtLjAyIDIuNjEtLjAxIDMuOTEtLjAyLjA4IDEuNTMuNjMgMy4wOSAxLjc1IDQuMTcgMS4xMiAxLjExIDIuNyAxLjYyIDQuMjQgMS43OXY0LjAzYy0xLjQ0LS4wNS0yLjg5LS4zNS00LjItLjk3LS41Ny0uMjYtMS4xLS41OS0xLjYyLS45My0uMDEgMi45Mi4wMSA1Ljg0LS4wMiA4Ljc1LS4wOCAxLjQtLjU0IDIuNzktMS4zNSAzLjk0LTEuMzEgMS45Mi0zLjU4IDMuMTctNS45MSAzLjIxLTEuNDMuMDgtMi44Ni0uMzEtNC4wOC0xLjAzLTIuMDItMS4xOS0zLjQ0LTMuMzctMy42NS01LjcxLS4wMi0uNS0uMDMtMS0uMDEtMS40OS4xOC0xLjkgMS4xMi0zLjcyIDIuNTgtNC45NiAxLjY2LTEuNDQgMy45OC0yLjEzIDYuMTUtMS43Mi4wMiAxLjQ4LS4wNCAyLjk2LS4wNCA0LjQ0LS45OS0uMzItMi4xNS0uMjMtMy4wMi4zNy0uNjMuNDEtMS4xMSAxLjA0LTEuMzYgMS43NS0uMjEuNTEtLjE1IDEuMDctLjE0IDEuNjEuMjQgMS42NCAxLjgyIDMuMDIgMy41IDIuODcgMS4xMi0uMDEgMi4xOS0uNjYgMi43Ny0xLjYxLjE5LS4zMy40LS42Ny40MS0xLjA2LjEtMS43OS4wNi0zLjU3LjA3LTUuMzYuMDEtNC4wMy0uMDEtOC4wNS4wMi0xMi4wN3oiLz48L3N2Zz4=" alt="" class="lr-h-ico">TikTok</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><span class="rt r-pro">Foto e video</span><i></i><b>Guardano</b><span class="rt r-acc w">Account</span><span class="rt r-str w">Strategia</span><span class="rt r-dc w">Direzione creativa</span><span class="rt r-des w">Designer</span><span class="rt r-adv w">ADV</span></div><h2><img src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMTExMTExIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+VGlrVG9rPC90aXRsZT48cGF0aCBkPSJNMTIuNTI1LjAyYzEuMzEtLjAyIDIuNjEtLjAxIDMuOTEtLjAyLjA4IDEuNTMuNjMgMy4wOSAxLjc1IDQuMTcgMS4xMiAxLjExIDIuNyAxLjYyIDQuMjQgMS43OXY0LjAzYy0xLjQ0LS4wNS0yLjg5LS4zNS00LjItLjk3LS41Ny0uMjYtMS4xLS41OS0xLjYyLS45My0uMDEgMi45Mi4wMSA1Ljg0LS4wMiA4Ljc1LS4wOCAxLjQtLjU0IDIuNzktMS4zNSAzLjk0LTEuMzEgMS45Mi0zLjU4IDMuMTctNS45MSAzLjIxLTEuNDMuMDgtMi44Ni0uMzEtNC4wOC0xLjAzLTIuMDItMS4xOS0zLjQ0LTMuMzctMy42NS01LjcxLS4wMi0uNS0uMDMtMS0uMDEtMS40OS4xOC0xLjkgMS4xMi0zLjcyIDIuNTgtNC45NiAxLjY2LTEuNDQgMy45OC0yLjEzIDYuMTUtMS43Mi4wMiAxLjQ4LS4wNCAyLjk2LS4wNCA0LjQ0LS45OS0uMzItMi4xNS0uMjMtMy4wMi4zNy0uNjMuNDEtMS4xMSAxLjA0LTEuMzYgMS43NS0uMjEuNTEtLjE1IDEuMDctLjE0IDEuNjEuMjQgMS42NCAxLjgyIDMuMDIgMy41IDIuODcgMS4xMi0uMDEgMi4xOS0uNjYgMi43Ny0xLjYxLjE5LS4zMy40LS42Ny40MS0xLjA2LjEtMS43OS4wNi0zLjU3LjA3LTUuMzYuMDEtNC4wMy0uMDEtOC4wNS4wMi0xMi4wN3oiLz48L3N2Zz4=" alt="" class="lr-h-ico">TikTok</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">Stesso calendario di Instagram, ma il video deve funzionare nei primi due secondi. Claude aiuta a scrivere la scaletta prima di girare.</p>
 <dl class="ml-dl">
@@ -2298,7 +2354,7 @@ Non giudicare chi ha scritto il testo. Correggi il testo.</pre></div>
 </article>
 
 <article class="node has-tracker" data-title="Shooting e contenuti" data-group="Il cliente" data-topic="cliente" data-list="servizi" data-list-label="Shooting e contenuti" data-list-sub="foto e video">
-<div class="scene ml-scene"><h2>Shooting e creazione contenuti</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-pro">Foto e video</span><span class="rt r-smm">SMM</span><i></i><b>Guardano</b><span class="rt r-acc w">Account</span><span class="rt r-str w">Strategia</span><span class="rt r-dc w">Direzione creativa</span><span class="rt r-des w">Designer</span><span class="rt r-adv w">ADV</span></div><h2>Shooting e creazione contenuti</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">Al massimo uno shooting al mese, pianificato due mesi prima. Dal PED approvato Claude prepara la shooting list, che fotografo e videomaker correggono.</p>
 <dl class="ml-dl">
@@ -2321,7 +2377,7 @@ Non giudicare chi ha scritto il testo. Correggi il testo.</pre></div>
 </article>
 
 <article class="node has-tracker" data-title="Grafica" data-group="Il cliente" data-topic="cliente" data-list="servizi" data-list-label="Grafica" data-list-sub="post, storie, copertine">
-<div class="scene ml-scene"><h2>Grafica</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-des">Designer</span><span class="rt r-dc">Direzione creativa</span><i></i><b>Guardano</b><span class="rt r-smm w">SMM</span><span class="rt r-acc w">Account</span><span class="rt r-str w">Strategia</span><span class="rt r-pro w">Foto e video</span><span class="rt r-adv w">ADV</span></div><h2>Grafica</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">Il designer usa Claude in due momenti: prima, per avere i testi da mettere in grafica; dopo, per un controllo sul brand prima della review.</p>
 <dl class="ml-dl">
@@ -2339,7 +2395,7 @@ Non giudicare chi ha scritto il testo. Correggi il testo.</pre></div>
 
 <!-- ============ IMPOSTAZIONI ============ -->
 <article class="node" data-title="Le impostazioni, una volta sola" data-group="Impostazioni" data-topic="admin">
-<div class="scene ml-scene" data-steps="2" data-step-labels="Regole sui connettori|Abilitare le skill" data-strip="Connettori|Permessi|Skill"><h2>Le impostazioni, una volta sola</h2>
+<div class="scene ml-scene" data-steps="2" data-step-labels="Regole sui connettori|Abilitare le skill" data-strip="Connettori|Permessi|Skill"><div class="who-bar"><b>Fa</b><span class="rt r-own">Owner</span><i></i><b>Guardano</b><span class="rt r-smm w">SMM</span><span class="rt r-acc w">Account</span><span class="rt r-str w">Strategia</span><span class="rt r-dc w">Direzione creativa</span><span class="rt r-des w">Designer</span><span class="rt r-pro w">Foto e video</span><span class="rt r-adv w">ADV</span></div><h2>Le impostazioni, una volta sola</h2>
 <div class="ml-proc">
 <div>
 <div data-at="0"><h3>Aggiungi i connettori per il team</h3><p class="ml-where"><b>Organization settings</b> › <b>Connectors</b> › <b>Browse connectors</b> › <b>Google Drive</b> › <b>Add to your team</b></p><p class="ml-where">Lo stesso per <b>Gmail</b> e <b>Google Calendar</b>. ClickUp: cercalo nella directory; se non c’è, si aggiunge come connettore personalizzato.</p><p class="ml-say">L’amministratore abilita. Poi ognuno collega il proprio account.</p></div>
@@ -2383,7 +2439,7 @@ Cancellare         → Blocked</div><p class="ml-say">Claude prepara, la persona
 
 <!-- ============ MATERIALI ============ -->
 <article class="node has-tracker" data-title="I file di un progetto cliente" data-group="Materiali" data-topic="materiali" data-list="materiali" data-list-label="Tutti i file" data-list-sub="">
-<div class="scene ml-scene"><h2>I file di un progetto cliente</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Prepara</b><span>ognuno il file che conosce</span><i></i><b>Usano</b><span class="rt r-all">Tutti</span></div><h2>I file di un progetto cliente</h2>
 <p class="ml-intro">Dieci file, sempre con lo stesso nome, per ogni cliente. Rispondono a quattro domande che Claude si farebbe prima di scrivere una riga.</p>
 <div class="ml-groups">
 <div><h3>Chi è il cliente</h3><p>Identità, obiettivi, decisioni prese con lui.</p><code>brandbook.md<br>brief-e-call.md</code></div>
@@ -2395,7 +2451,7 @@ Cancellare         → Blocked</div><p class="ml-say">Claude prepara, la persona
 </article>
 
 <article class="node has-tracker" data-title="Il brandbook" data-group="Materiali" data-topic="materiali" data-list="materiali" data-list-label="Brandbook" data-list-sub="brandbook.md">
-<div class="scene ml-scene"><h2>Il brandbook</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-dc">Direzione creativa</span><span class="rt r-des">Designer</span></div><h2>Il brandbook</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">Le regole visive e verbali del cliente. Senza brandbook Claude usa un tono generico.</p>
 <dl class="ml-dl">
@@ -2403,7 +2459,7 @@ Cancellare         → Blocked</div><p class="ml-say">Claude prepara, la persona
 <dt>Formato</dt><dd>Markdown: la parte del brandbook che si può scrivere, cioè tono, parole sì e no, colori in HEX, font, regole del logo. Il PDF impaginato resta sul Drive.</dd>
 <dt>Dentro</dt><dd>Tono di voce, parole da usare e da evitare, palette, font, uso del logo, cosa si fa e cosa no.</dd>
 <dt>Fuori</dt><dd>Versioni vecchie, file sorgente di Illustrator o InDesign, proposte non approvate.</dd>
-<dt>Chi e quando</dt><dd>Direzione creativa con la SMM, una volta. Si sostituisce solo se cambia il brand.</dd>
+<dt>Chi e quando</dt><dd>Direzione creativa con il designer del cliente, una volta. La SMM rilegge il tono. Si sostituisce solo se cambia il brand.</dd>
 </dl></div>
 <div><div class="ml-doc"><div class="ml-doc-h"><span class="ml-ext m">MD</span>brandbook.md</div>
 <div class="ml-doc-b"><h5># Brand La Rue</h5>
@@ -2418,7 +2474,7 @@ Cancellare         → Blocked</div><p class="ml-say">Claude prepara, la persona
 </article>
 
 <article class="node has-tracker" data-title="Brief e verbali delle call" data-group="Materiali" data-topic="materiali" data-list="materiali" data-list-label="Brief e call" data-list-sub="brief-e-call.md">
-<div class="scene ml-scene"><h2>Brief e verbali delle call</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-acc">Account</span></div><h2>Brief e verbali delle call</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">Quello che il cliente ha chiesto e quello che avete deciso con lui. Serve perché il brandbook non dice cosa vuole il cliente questo trimestre.</p>
 <dl class="ml-dl">
@@ -2442,7 +2498,7 @@ Cancellare         → Blocked</div><p class="ml-say">Claude prepara, la persona
 </article>
 
 <article class="node has-tracker" data-title="Gli esempi, buoni e scartati" data-group="Materiali" data-topic="materiali" data-list="materiali" data-list-label="Esempi" data-list-sub="esempi.md">
-<div class="scene ml-scene"><h2>Gli esempi, buoni e scartati</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><span class="rt r-dc">Direzione creativa</span><span class="rt r-pro">Foto e video</span><span class="who-note">foto e video aggiunge i video</span></div><h2>Gli esempi, buoni e scartati</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">È il file che cambia di più le risposte. “Ironico” può voler dire molte cose; un post approvato mostra cosa intende il cliente.</p>
 <dl class="ml-dl">
@@ -2463,7 +2519,7 @@ Cancellare         → Blocked</div><p class="ml-say">Claude prepara, la persona
 </article>
 
 <article class="node has-tracker" data-title="Le rubriche" data-group="Materiali" data-topic="materiali" data-list="materiali" data-list-label="Rubriche" data-list-sub="rubriche.xlsx">
-<div class="scene ml-scene"><h2>Le rubriche</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span></div><h2>Le rubriche</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">Il perimetro del piano editoriale. Con le rubriche caricate, Claude propone contenuti dentro le vostre categorie invece di inventarne di nuove.</p>
 <dl class="ml-dl">
@@ -2485,7 +2541,7 @@ Cancellare         → Blocked</div><p class="ml-say">Claude prepara, la persona
 </article>
 
 <article class="node has-tracker" data-title="Lo storico del PED" data-group="Materiali" data-topic="materiali" data-list="materiali" data-list-label="Storico PED" data-list-sub="ped-storico.xlsx">
-<div class="scene ml-scene"><h2>Lo storico del PED</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span></div><h2>Lo storico del PED</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">Gli ultimi tre mesi di indicazioni e caption approvate. Serve a non ripetersi e a dare a Claude il ritmo reale del cliente.</p>
 <dl class="ml-dl">
@@ -2507,7 +2563,7 @@ Cancellare         → Blocked</div><p class="ml-say">Claude prepara, la persona
 </article>
 
 <article class="node has-tracker" data-title="Il report del trimestre" data-group="Materiali" data-topic="materiali" data-list="materiali" data-list-label="Report" data-list-sub="report-trimestre.md">
-<div class="scene ml-scene"><h2>Il report del trimestre</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><span class="rt r-adv">ADV</span></div><h2>Il report del trimestre</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">I numeri dell’ultimo trimestre. Con il report caricato, Claude sa quali rubriche e formati hanno funzionato.</p>
 <dl class="ml-dl">
@@ -2530,19 +2586,19 @@ Cancellare         → Blocked</div><p class="ml-say">Claude prepara, la persona
 </article>
 
 <article class="node has-tracker" data-title="I template di consegna" data-group="Materiali" data-topic="materiali" data-list="materiali" data-list-label="Template" data-list-sub="template-ped.xlsx · template-shooting.docx">
-<div class="scene ml-scene"><h2>I template di consegna</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-acc">Account</span><span class="rt r-pro">Foto e video</span><span class="who-note">una volta, per tutti i clienti</span></div><h2>I template di consegna</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">Il formato esatto in cui lavorate. Così Claude risponde con righe pronte da incollare nello sheet.</p>
 <dl class="ml-dl">
 <dt>Da dove</dt><dd>Lo sheet PED e il documento della shooting list che usate oggi, svuotati.</dd>
 <dt>Formato</dt><dd>XLSX per il PED, DOCX per la shooting list.</dd>
-<dt>Dentro</dt><dd>Solo le intestazioni, più una riga compilata come esempio.</dd>
+<dt>Dentro</dt><dd>Solo le intestazioni, più una riga compilata come esempio. In fondo la colonna <b>Stato</b>, con il menu a tendina: Claude la compila sempre con “Da approvare”.</dd>
 <dt>Fuori</dt><dd>Contenuti di un altro cliente rimasti nel file.</dd>
 <dt>Chi e quando</dt><dd>Uguali per tutti i clienti: si preparano una volta e si tengono nel progetto “Template Marmellata”.</dd>
 </dl></div>
 <div><div class="ml-doc"><div class="ml-doc-h"><span class="ml-ext x">XLSX</span>template-ped.xlsx</div>
-<div class="ml-doc-b"><table><tr><th>Data</th><th>Canale</th><th>Rubrica</th><th>Formato</th><th>Concept</th><th>Caption</th><th>Rif. visivo</th><th>Note</th></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></div></div>
+<div class="ml-doc-b"><table><tr><th>Data</th><th>Canale</th><th>Rubrica</th><th>Formato</th><th>Concept</th><th>Caption</th><th>Rif. visivo</th><th>Chi realizza</th><th>Note</th><th class="new">Stato</th></tr>
+<tr class="da"><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="new"><span class="st da">Da approvare</span></td></tr></table></div></div>
 <div class="ml-doc" style="margin-top:10px"><div class="ml-doc-h"><span class="ml-ext d">DOCX</span>template-shooting.docx</div>
 <div class="ml-doc-b"><table><tr><th>Scena</th><th>Inquadrature</th><th>Props</th><th>Comparse</th><th>Formati</th></tr>
 <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td></tr></table></div></div>
@@ -2552,7 +2608,7 @@ Cancellare         → Blocked</div><p class="ml-say">Claude prepara, la persona
 </article>
 
 <article class="node has-tracker" data-title="Scheda progetto e changelog" data-group="Materiali" data-topic="materiali" data-list="materiali" data-list-label="Scheda e changelog" data-list-sub="scheda-progetto.md · changelog.md">
-<div class="scene ml-scene"><h2>Scheda progetto e changelog</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><span class="who-note">chi ha Can edit</span></div><h2>Scheda progetto e changelog</h2>
 <div class="ml-deep">
 <div><p class="ml-lede">Due file piccoli per chi tiene il progetto. La scheda è una copia delle istruzioni; il changelog dice cosa è cambiato e quando.</p>
 <dl class="ml-dl">
@@ -2574,7 +2630,7 @@ Cancellare         → Blocked</div><p class="ml-say">Claude prepara, la persona
 </article>
 
 <article class="node has-tracker" data-title="Esportare dal Drive" data-group="Materiali" data-topic="materiali" data-list="materiali" data-list-label="Esportare dal Drive" data-list-sub="">
-<div class="scene ml-scene" data-steps="1" data-step-labels="Rinominare" data-strip="Scarica|Rinomina"><h2>Esportare dal Drive</h2>
+<div class="scene ml-scene" data-steps="1" data-step-labels="Rinominare" data-strip="Scarica|Rinomina"><div class="who-bar"><b>Fa</b><span>chi ha preparato un file</span></div><h2>Esportare dal Drive</h2>
 <div class="ml-proc">
 <div>
 <div data-at="0"><h3>Scarica dal file originale</h3><p class="ml-where">Documenti: <b>File</b> › <b>Scarica</b> › <b>Markdown (.md)</b></p><p class="ml-where">Fogli: <b>File</b> › <b>Scarica</b> › <b>Microsoft Excel (.xlsx)</b></p><div class="ml-warn">Perché non collegare il Drive? Nei progetti condivisi l’aggiunta di file dal Drive è disattivata. Si caricano gli export.</div></div>
@@ -2612,7 +2668,7 @@ Verbali LaRue 2026.md
 </article>
 
 <article class="node has-tracker" data-title="Prima di caricare" data-group="Materiali" data-topic="materiali" data-list="materiali" data-list-label="Controllo finale" data-list-sub="">
-<div class="scene ml-scene"><h2>Prima di caricare, un controllo</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-str">Strategia</span><span class="rt r-dc">Direzione creativa</span><span class="who-note">controllano i file degli altri</span></div><h2>Prima di caricare, un controllo</h2>
 <ul class="ml-check">
 <li><span>Niente fee, preventivi, contratti<small>restano nei gestionali</small></span></li>
 <li><span>Niente dati personali<small>telefoni, indirizzi, dati di comparse e influencer</small></span></li>
@@ -2628,7 +2684,7 @@ Verbali LaRue 2026.md
 
 <!-- ============ IL PROGETTO ============ -->
 <article class="node" data-title="Crea il progetto" data-group="Il progetto" data-topic="crea">
-<div class="scene ml-scene" data-steps="3" data-step-labels="New Project|Nome e visibilità|Il progetto vuoto" data-strip="Projects|New Project|Nome e visibilità|Progetto creato"><h2>Crea il progetto</h2>
+<div class="scene ml-scene" data-steps="3" data-step-labels="New Project|Nome e visibilità|Il progetto vuoto" data-strip="Projects|New Project|Nome e visibilità|Progetto creato"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><i></i><b>Guardano</b><span class="rt r-acc w">Account</span><span class="rt r-str w">Strategia</span><span class="rt r-dc w">Direzione creativa</span><span class="rt r-des w">Designer</span><span class="rt r-pro w">Foto e video</span><span class="rt r-adv w">ADV</span></div><h2>Crea il progetto</h2>
 <div class="ml-proc">
 <div>
 <div data-at="0"><h3>Apri Projects</h3><p class="ml-where">Barra a sinistra › <b>Projects</b>, oppure vai a <b>claude.ai/projects</b></p><p class="ml-say">Se la barra è chiusa, passaci sopra con il mouse.</p></div>
@@ -2654,11 +2710,11 @@ Verbali LaRue 2026.md
 </div>
 <div class="ml-shot-meta"><span>La mano mostra dove cliccare, nell’ordine giusto.</span><label class="ml-upload">Inserisci lo screenshot di questo passo<input type="file" accept="image/*"></label></div>
 </div></div></div>
-<aside class="ml-notes"><p>Tutti insieme, un passo alla volta. Sul form fermatevi: chi vede “Project coordinator” lo spegne, altrimenti non troverà il pulsante di condivisione.</p></aside>
+<aside class="ml-notes"><p>Clicca solo la SMM che segue il cliente, al proiettore. Gli altri seguono sul proprio schermo ma non creano il progetto, altrimenti nascono doppioni. Sul form fermatevi: “Project coordinator” va spento, altrimenti non si trova il pulsante di condivisione.</p></aside>
 </article>
 
 <article class="node" data-title="Cosa incollare nelle istruzioni" data-group="Il progetto" data-topic="crea">
-<div class="scene ml-scene"><h2>Cosa incollare nelle istruzioni</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><i></i><b>Guardano</b><span class="rt r-acc w">Account</span><span class="rt r-str w">Strategia</span><span class="rt r-dc w">Direzione creativa</span><span class="rt r-des w">Designer</span><span class="rt r-pro w">Foto e video</span><span class="rt r-adv w">ADV</span></div><h2>Cosa incollare nelle istruzioni</h2>
 <div class="ml-instr">
 <div><pre id="instr-larue"><span class="h"># PROGETTO La Rue Baguette</span>
 Responsabile: <span class="v">[SMM del cliente]</span> · Aggiornato il <span class="v">[data]</span>
@@ -2688,13 +2744,15 @@ Usa solo le rubriche attive in rubriche.xlsx, salvo richiesta esplicita.
 
 <span class="h">## Formato delle indicazioni PED</span>
 Una riga per post, con le colonne di template-ped.xlsx:
-Data | Canale | Rubrica | Formato | Concept | Caption | Rif. visivo | Note
+Data | Canale | Rubrica | Formato | Concept | Caption | Rif. visivo | Chi realizza | Note | Stato
 
 <span class="h">## Regole</span>
 - Non inventare dati, prezzi, date o prodotti: se mancano, chiedi.
 - Prima di proporre un concept, controlla ped-storico.xlsx per non ripeterti.
 - Mai fee, preventivi o dati personali nelle risposte.
 - Se il brief non è chiaro, fai al massimo tre domande, poi scrivi una bozza.
+- Ogni file che produci è una bozza: colonna Stato = Da approvare.
+  Non scrivere mai Approvato: lo decide una persona.
 
 <span class="h">## Come rispondere</span>
 In italiano. Prima l'output nel formato richiesto, poi al massimo tre righe di note.</pre>
@@ -2732,6 +2790,8 @@ Una riga per post, con le colonne di template-ped.xlsx.
 - Prima di proporre un concept, controlla ped-storico.xlsx per non ripeterti.
 - Mai fee, preventivi o dati personali nelle risposte.
 - Se il brief non è chiaro, fai al massimo tre domande, poi scrivi una bozza.
+- Ogni file che produci è una bozza: colonna Stato = Da approvare.
+  Non scrivere mai Approvato: lo decide una persona.
 
 <span class="h">## Come rispondere</span>
 In italiano. Prima l'output nel formato richiesto, poi al massimo tre righe di note.</pre></div>
@@ -2743,7 +2803,7 @@ In italiano. Prima l'output nel formato richiesto, poi al massimo tre righe di n
 </article>
 
 <article class="node" data-title="Riempi il progetto" data-group="Il progetto" data-topic="crea">
-<div class="scene ml-scene" data-steps="2" data-step-labels="Carica i file|Memoria separata" data-strip="Istruzioni|File|Memoria"><h2>Riempi il progetto</h2>
+<div class="scene ml-scene" data-steps="2" data-step-labels="Carica i file|Memoria separata" data-strip="Istruzioni|File|Memoria"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><i></i><b>Guardano</b><span class="rt r-acc w">Account</span><span class="rt r-str w">Strategia</span><span class="rt r-dc w">Direzione creativa</span><span class="rt r-des w">Designer</span><span class="rt r-pro w">Foto e video</span><span class="rt r-adv w">ADV</span></div><h2>Riempi il progetto</h2>
 <div class="ml-proc">
 <div>
 <div data-at="0"><h3>Incolla le istruzioni</h3><p class="ml-where">A destra › <b>Instructions</b> › <b>Set project instructions</b> › incolla › <b>Save instructions</b></p><p class="ml-say">Valgono per ogni chat del progetto, di chiunque.</p></div>
@@ -2779,7 +2839,7 @@ SMM, designer, foto e video, account…
 </article>
 
 <article class="node" data-title="Condividi con il team" data-group="Il progetto" data-topic="crea">
-<div class="scene ml-scene" data-steps="2" data-step-labels="Persone e permessi|Fissa il progetto" data-strip="Share project|Persone e permessi|Puntina"><h2>Condividi con il team</h2>
+<div class="scene ml-scene" data-steps="2" data-step-labels="Persone e permessi|Fissa il progetto" data-strip="Share project|Persone e permessi|Puntina"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><i></i><b>Guardano</b><span class="rt r-acc w">Account</span><span class="rt r-str w">Strategia</span><span class="rt r-dc w">Direzione creativa</span><span class="rt r-des w">Designer</span><span class="rt r-pro w">Foto e video</span><span class="rt r-adv w">ADV</span></div><h2>Condividi con il team</h2>
 <div class="ml-proc">
 <div>
 <div data-at="0"><h3>Share project</h3><p class="ml-where">In alto, accanto al nome › <b>Share project</b></p><div class="ml-warn">Il pulsante non c’è? Il progetto è stato creato con “Project coordinator” acceso, oppure la condivisione è disattivata nelle impostazioni dell’organizzazione.</div></div>
@@ -2787,7 +2847,7 @@ SMM, designer, foto e video, account…
 SMM, account, strategia, direzione creativa
 
 Can view
-designer, foto e video</div><p class="ml-say">Con Can view si usa il progetto e si chatta, ma non si cambiano istruzioni e file.</p></div>
+designer, foto e video, ADV</div><p class="ml-say">Con Can view si usa il progetto e si chatta, ma non si cambiano istruzioni e file.</p><p class="ml-where">Se l’ADV aggiorna <code>report-trimestre.md</code>, gli serve Can edit. Altrimenti passa l’export alla SMM.</p></div>
 <div data-at="2" hidden><h3>Fissa il progetto</h3><p class="ml-where">Icona <b>puntina</b> in alto a destra, oppure <b>…</b> › <b>Pin</b> dalla pagina Projects</p><p class="ml-say">Gli altri lo trovano in <b>Shared with you</b>.</p><p class="ml-where">Le chat restano personali: quelle utili si condividono una per una.</p></div>
 </div>
 <div class="ml-shot">
@@ -2816,7 +2876,7 @@ designer, foto e video</div><p class="ml-say">Con Can view si usa il progetto e 
 </article>
 
 <article class="node" data-title="La prima chat di prova" data-group="Il progetto" data-topic="crea">
-<div class="scene ml-scene" data-steps="1" data-step-labels="Il test" data-strip="Connettori|Test"><h2>La prima chat di prova</h2>
+<div class="scene ml-scene" data-steps="1" data-step-labels="Il test" data-strip="Connettori|Test"><div class="who-bar"><b>Fa</b><span class="rt r-all">Tutti</span><span class="who-note">ognuno dal proprio account, anche con Can view</span></div><h2>La prima chat di prova</h2>
 <div class="ml-proc">
 <div>
 <div data-at="0"><h3>Collega i tuoi connettori</h3><p class="ml-where">Nella chat del progetto › <b>+</b> in basso a sinistra › <b>Connectors</b> › accendi <b>Google Drive</b> e <b>Google Calendar</b></p><p class="ml-say">La prima volta chiede di accedere con il tuo account Google. Lo fa ognuno, una volta.</p></div>
@@ -2843,7 +2903,7 @@ designer, foto e video</div><p class="ml-say">Con Can view si usa il progetto e 
 </article>
 
 <article class="node" data-title="Quattro intoppi frequenti" data-group="Il progetto" data-topic="crea">
-<div class="scene ml-scene"><h2>Quattro intoppi frequenti</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Per</b><span class="rt r-all">Tutti</span></div><h2>Quattro intoppi frequenti</h2>
 <div class="ml-traps">
 <div class="ml-trap"><h3>Manca “Share project”</h3><p>Il progetto è nella versione beta (Project coordinator acceso), che non si condivide. Va ricreato con l’interruttore spento.</p></div>
 <div class="ml-trap"><h3>Drive non compare tra i file</h3><p>Nei progetti condivisi l’aggiunta da Drive è disattivata. Si caricano gli export, oppure si legge il Drive dalla chat con il connettore.</p></div>
@@ -2856,7 +2916,7 @@ designer, foto e video</div><p class="ml-say">Con Can view si usa il progetto e 
 
 <!-- ============ NEL LAVORO ============ -->
 <article class="node" data-title="Ogni ruolo, il suo prompt" data-group="Nel lavoro" data-topic="uso">
-<div class="scene ml-scene"><h2>Ogni ruolo, il suo prompt</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span>ognuno il prompt del proprio ruolo</span></div><h2>Ogni ruolo, il suo prompt</h2>
 <div class="ml-roles" style="margin-top:18px">
 <div>
 <button class="tool-choice" type="button" data-role-panel="r-smm" aria-pressed="true"><strong>SMM</strong><span>Indicazioni PED, community</span></button>
@@ -2864,25 +2924,29 @@ designer, foto e video</div><p class="ml-say">Con Can view si usa il progetto e 
 <button class="tool-choice" type="button" data-role-panel="r-des" aria-pressed="false"><strong>Designer</strong><span>Grafiche, controllo brand</span></button>
 <button class="tool-choice" type="button" data-role-panel="r-pro" aria-pressed="false"><strong>Foto e video</strong><span>Shooting list, tagli</span></button>
 <button class="tool-choice" type="button" data-role-panel="r-acc" aria-pressed="false"><strong>Account</strong><span>Consegna, modifiche del cliente</span></button>
+<button class="tool-choice" type="button" data-role-panel="r-adv" aria-pressed="false"><strong>ADV</strong><span>Piano mensile, copertura post</span></button>
 </div>
 <div>
 <div class="ml-role-panel" id="r-smm"><div class="ml-prompts">
-<div class="ml-prompt"><q>Prepara le indicazioni PED di [mese] per La Rue: 24 contenuti tra Instagram e TikTok, solo rubriche attive, nel formato del template. Segna con [FOTO] i post che richiedono materiale dallo shooting.</q><div class="ml-meta"><span>oggi 2h30 per cliente e canale</span><button class="ml-copy" type="button">Copia</button></div></div>
-<div class="ml-prompt"><q>Ecco i commenti e i DM di oggi. Proponi una risposta per ciascuno nel tono di La Rue ed elenca a parte quelli da girare al cliente.</q><div class="ml-meta"><span>oggi 15–35 minuti a sessione</span><button class="ml-copy" type="button">Copia</button></div></div></div></div>
+<div class="ml-prompt"><q>Prepara le indicazioni PED di [mese] per La Rue: 24 contenuti tra Instagram e TikTok, solo rubriche attive, nel formato del template. Segna con [FOTO] i post che richiedono materiale dallo shooting. Restituisci un file xlsx da approvare.</q><div class="ml-meta"><span>oggi 2h30 per cliente e canale</span><button class="ml-copy" type="button">Copia</button></div></div>
+<div class="ml-prompt"><q>Ecco i commenti e i DM di oggi. Proponi una risposta per ciascuno nel tono di La Rue, in un file xlsx da approvare. Segna “Da girare al cliente” i reclami e le richieste commerciali.</q><div class="ml-meta"><span>oggi 15–35 minuti a sessione</span><button class="ml-copy" type="button">Copia</button></div></div></div></div>
 <div class="ml-role-panel" id="r-rev" hidden><div class="ml-prompts">
-<div class="ml-prompt"><q>Rivedi le indicazioni PED allegate: coerenza con rubriche e tono, post deboli, ripetizioni rispetto allo storico. Voto da 1 a 5 per post, con il motivo.</q><div class="ml-meta"><span>oggi 20–30 minuti per cliente</span><button class="ml-copy" type="button">Copia</button></div></div>
+<div class="ml-prompt"><q>Rivedi il file PED allegato: coerenza con rubriche e tono, post deboli, ripetizioni rispetto allo storico. Scrivi voto da 1 a 5 e motivo in Note review e metti “Da correggere” dove serve. Non toccare lo Stato delle altre righe: Approvato lo scrivo io.</q><div class="ml-meta"><span>oggi 20–30 minuti per cliente</span><button class="ml-copy" type="button">Copia</button></div></div>
 <div class="ml-prompt"><q>[allega il pacchetto grafiche] Controllo prima della mia review: refusi nei testi, formati, coerenza con il brandbook. Elenca solo i problemi.</q><div class="ml-meta"><span>oggi 30–45 minuti per cliente</span><button class="ml-copy" type="button">Copia</button></div></div></div></div>
 <div class="ml-role-panel" id="r-des" hidden><div class="ml-prompts">
-<div class="ml-prompt"><q>Dalle indicazioni approvate di [mese], per ogni post dammi il testo in grafica (massimo 40 caratteri), la gerarchia delle informazioni e i formati di export per Instagram e TikTok.</q><div class="ml-meta"><span>oggi 4–8 ore per cliente al mese</span><button class="ml-copy" type="button">Copia</button></div></div>
+<div class="ml-prompt"><q>Dalle indicazioni approvate di [mese], per ogni post dammi il testo in grafica (massimo 40 caratteri), la gerarchia delle informazioni e i formati di export per Instagram e TikTok. File xlsx da approvare.</q><div class="ml-meta"><span>oggi 4–8 ore per cliente al mese</span><button class="ml-copy" type="button">Copia</button></div></div>
 <div class="ml-prompt"><q>[allega la bozza] Questa grafica rispetta il brandbook? Colori, font, spazi, logo. Rispondi con una lista: ok o da correggere.</q><div class="ml-meta"><span>prima della review</span><button class="ml-copy" type="button">Copia</button></div></div></div></div>
 <div class="ml-role-panel" id="r-pro" hidden><div class="ml-prompts">
-<div class="ml-prompt"><q>Dai post segnati [FOTO] nel PED approvato, prepara la shooting list nel formato del template: scene, inquadrature, props, comparse, formati (9:16 per TikTok). Ciclo anticipato di due mesi.</q><div class="ml-meta"><span>oggi 4–6 ore</span><button class="ml-copy" type="button">Copia</button></div></div>
-<div class="ml-prompt"><q>Dalla trascrizione allegata proponi tre tagli da 15–30 secondi, con timecode di inizio e fine e un titolo per ciascuno.</q><div class="ml-meta"><span>oggi 1–4 ore per pacchetto</span><button class="ml-copy" type="button">Copia</button></div></div></div></div>
+<div class="ml-prompt"><q>Dai post segnati [FOTO] nel PED approvato, prepara la shooting list nel formato del template: scene, inquadrature, props, comparse, formati (9:16 per TikTok). File xlsx da approvare.</q><div class="ml-meta"><span>oggi 4–6 ore</span><button class="ml-copy" type="button">Copia</button></div></div>
+<div class="ml-prompt"><q>Dalla trascrizione allegata proponi tre tagli da 15–30 secondi, con timecode di inizio e fine e un titolo per ciascuno, in un file xlsx da approvare.</q><div class="ml-meta"><span>oggi 1–4 ore per pacchetto</span><button class="ml-copy" type="button">Copia</button></div></div></div></div>
 <div class="ml-role-panel" id="r-acc" hidden><div class="ml-prompts">
 <div class="ml-prompt"><q>Scrivi la mail di consegna del PED di [mese] al cliente: cosa contiene, cosa deve approvare entro il 29, dove trova i file. Tono cordiale e breve. Solo bozza.</q><div class="ml-meta"><span>oggi 10 minuti per cliente</span><button class="ml-copy" type="button">Copia</button></div></div>
-<div class="ml-prompt"><q>Ecco le risposte del cliente, mail e WhatsApp incollati. Elenca ogni modifica richiesta, il post a cui si riferisce e chi deve farla: grafico, SMM o videomaker.</q><div class="ml-meta"><span>oggi molto variabile</span><button class="ml-copy" type="button">Copia</button></div></div></div></div>
+<div class="ml-prompt"><q>Ecco le risposte del cliente, mail e WhatsApp incollati. Fai un file xlsx con una riga per modifica: post, modifica richiesta, chi deve farla (grafico, SMM o videomaker), Stato “Da fare”. Segna a parte quelle fuori strategia.</q><div class="ml-meta"><span>oggi molto variabile</span><button class="ml-copy" type="button">Copia</button></div></div></div></div>
+<div class="ml-role-panel" id="r-adv" hidden><div class="ml-prompts">
+<div class="ml-prompt"><q>Dall’export allegato degli ultimi tre mesi (pubblico, formato, creatività) proponi il piano ADV di [mese]: campagne, obiettivo, pubblico, budget e il motivo di ogni numero. File xlsx da approvare.</q><div class="ml-meta"><span>oggi 30–60 minuti per cliente</span><button class="ml-copy" type="button">Copia</button></div></div>
+<div class="ml-prompt"><q>Dall’export dei post organici del mese, quali hanno i numeri per una copertura ADV? Ordinali in un xlsx da approvare, con il motivo.</q><div class="ml-meta"><span>copertura post · 15 minuti a sessione</span><button class="ml-copy" type="button">Copia</button></div></div></div></div>
 </div></div>
-<p class="ml-sources" style="margin-top:14px">Tempi di oggi dalla mappatura dei processi (time tracking ClickUp, agosto e settembre 2026). Nessun prompt ripete il brief: lo conosce già il progetto.</p></div>
+<p class="ml-sources" style="margin-top:14px">Tempi di oggi dalla mappatura dei processi (time tracking ClickUp, agosto e settembre 2026). Nessun prompt ripete il brief: lo conosce già il progetto. Claude non è collegato ad Ads Manager: l’ADV lavora dagli export.</p></div>
 <aside class="ml-notes"><p>Ognuno prova il prompt del proprio ruolo, dentro il progetto La Rue, dal proprio account. Il pulsante “Copia” copia il testo.</p></aside>
 </article>
 
@@ -2900,9 +2964,100 @@ designer, foto e video</div><p class="ml-say">Con Can view si usa il progetto e 
 <aside class="ml-notes"><p>Le date sono quelle del ciclo A nel file dei processi (mese precedente alla pubblicazione).</p></aside>
 </article>
 
+
+<!-- ============ BOZZE DA APPROVARE ============ -->
+<article class="node" data-title="Chi passa la palla a chi" data-group="Bozze da approvare" data-topic="bozze">
+<div class="scene ml-scene"><div class="who-bar"><b>Per</b><span class="rt r-all">Tutti</span></div><h2>Claude prepara, una persona approva</h2>
+<p class="ml-intro">Il giro di oggi resta lo stesso. Cambia il punto di partenza: a ogni passaggio arriva un file Excel già nel formato giusto, con la colonna Stato su “Da approvare”.</p>
+<div class="flow7"><div class="r-smm"><span class="rt r-smm">SMM</span><h3>Indicazioni PED</h3><p>Claude scrive le righe nel formato dello sheet.</p><span class="st da">Da approvare</span></div><div class="r-str"><span class="rt r-str">Strategia</span><h3>Review interna</h3><p>Legge le note di Claude, poi decide riga per riga.</p><span class="st ok">Approvato</span> <span class="st cor">Da correggere</span></div><div class="r-des"><span class="rt r-des">Designer · video</span><h3>Contenuti</h3><p>Testi in grafica, shooting list, tagli: altri file da approvare.</p><span class="st da">Da approvare</span></div><div class="r-dc"><span class="rt r-dc">Direzione creativa</span><h3>Review contenuti</h3><p>Controllo brand fatto prima da Claude.</p><span class="st ok">Approvato</span></div><div class="r-acc"><span class="rt r-acc">Account</span><h3>Consegna</h3><p>Bozza della mail. Al cliente scrive solo l’account.</p><span class="st da">Da approvare</span></div><div class="r-acc"><span class="rt r-acc">Account</span><h3>Modifiche</h3><p>Un file con una riga per modifica e la persona che la fa.</p><span class="st fare">Da fare</span></div><div class="r-smm"><span class="rt r-smm">SMM</span><h3>Programmazione</h3><p>Le righe approvate diventano pronte, poi programmate.</p><span class="st pub">Pronto da pubblicare</span></div></div>
+<p class="ml-sources" style="margin-top:18px">Passaggi e approvazioni dalla mappatura dei processi, scheda P1 (step 1.03–1.10).</p></div>
+<aside class="ml-notes"><p>Nessuno perde il suo pezzo di lavoro: chi approvava continua ad approvare. Claude non scrive mai “Approvato”.</p><p>Gli stati sono quelli che usate già nel controllo PED: da fare, in approvazione, approvati, pronti da pubblicare, programmati. “Da approvare” è il nome che diamo a “in approvazione” quando la riga l’ha scritta Claude.</p></aside>
+</article>
+
+<article class="node" data-title="Il file da approvare" data-group="Bozze da approvare" data-topic="bozze">
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><span class="who-note">vale per ogni ruolo</span></div><h2>Il file da approvare</h2>
+<div class="ml-deep" style="grid-template-columns:1fr 620px">
+<div><p class="ml-lede">Stesse colonne dello sheet di oggi, nello stesso ordine. In fondo quattro colonne in più, così l’incolla nello sheet continua a funzionare.</p>
+<dl class="ml-dl">
+<dt>Stato</dt><dd>Menu a tendina. Claude scrive sempre “Da approvare”; il resto lo cambia una persona.</dd>
+<dt>Proposto da</dt><dd>“Claude per SMM”, “Claude per ADV”…: si vede da dove arriva la riga.</dd>
+<dt>Approvato da</dt><dd>Vuoto finché qualcuno non approva.</dd>
+<dt>Note review</dt><dd>Dati mancanti segnalati da Claude, commenti della review.</dd>
+<dt>Nome file</dt><dd><code>ped-la-rue-baguette-2027-01-DA-APPROVARE.xlsx</code></dd>
+</dl>
+<div class="ml-prompt" style="margin-top:16px"><q>Prepara le indicazioni PED di [mese] come bozza da approvare.</q><div class="ml-meta"><span>Con la skill attiva basta questo</span><button class="ml-copy" type="button">Copia</button></div></div></div>
+<div><div class="ml-doc"><div class="ml-doc-h"><span class="ml-ext x">XLSX</span>ped-la-rue-baguette-2027-01-DA-APPROVARE.xlsx</div>
+<div class="ml-doc-b"><table><tr><th>Data</th><th>Rubrica</th><th>Concept</th><th>Chi realizza</th><th class="new">Stato</th><th>Proposto da</th><th>Note review</th></tr>
+<tr class="ok"><td>[gg/mm]</td><td>[rubrica]</td><td>[concept]</td><td>Designer</td><td class="new"><span class="st ok">Approvato</span></td><td>Claude per SMM</td><td></td></tr>
+<tr class="cor"><td>[gg/mm]</td><td>[rubrica]</td><td>[concept]</td><td>Foto e video</td><td class="new"><span class="st cor">Da correggere</span></td><td>Claude per SMM</td><td>simile a un post di [mese]</td></tr>
+<tr class="da"><td>[gg/mm]</td><td>[rubrica]</td><td>[concept]</td><td>SMM</td><td class="new"><span class="st da">Da approvare</span></td><td>Claude per SMM</td><td>manca il prezzo</td></tr>
+<tr class="da"><td>[gg/mm]</td><td>[rubrica]</td><td>[concept]</td><td>Designer</td><td class="new"><span class="st da">Da approvare</span></td><td>Claude per SMM</td><td></td></tr></table>
+<div class="st-legend"><span class="st da">Da approvare</span><span class="st cor">Da correggere</span><span class="st ok">Approvato</span><span class="st pub">Pronto da pubblicare</span><span class="st prog">Programmato</span></div></div></div>
+<p class="lr-mock-note" style="text-align:left;margin-top:8px">Struttura di esempio, colonne ridotte per stare nella slide</p></div>
+</div></div>
+<aside class="ml-notes"><p>La colonna Stato serve anche dopo il corso. Nel backlog, la programmazione automatica verso Metricool (A08), il controllo prima della review (A12) e la dashboard dello stato del PED (A20) partono tutti da una riga che passa ad “Approvato”.</p><p>A fine mese, filtrando Stato = Approvato si ottiene direttamente il nuovo <code>ped-storico.xlsx</code>.</p></aside>
+</article>
+
+<article class="node" data-title="Un file per ruolo" data-group="Bozze da approvare" data-topic="bozze">
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span>ognuno la sua riga</span></div><h2>Un file da approvare per ogni ruolo</h2>
+<table class="files7"><tr><th>Chi lo chiede</th><th>File e colonne in più</th><th>Chi approva</th><th>Passaggio</th></tr>
+<tr><td><span class="rt r-smm">SMM</span></td><td><code>ped-…-DA-APPROVARE.xlsx</code><small>colonne del PED, Chi realizza, [FOTO]</small></td><td><span class="rt r-str">Strategia</span></td><td><small>1.03 indicazioni PED</small></td></tr><tr><td><span class="rt r-str">Strategia</span></td><td><code>stesso file, rivisto</code><small>Note review con voto 1–5 e motivo</small></td><td>decide lei: <span class="st ok">Approvato</span> o <span class="st cor">Da correggere</span></td><td><small>1.04 review interna</small></td></tr><tr><td><span class="rt r-des">Designer</span></td><td><code>grafiche-…-DA-APPROVARE.xlsx</code><small>post, testo in grafica (max 40 caratteri), gerarchia, formati di export</small></td><td><span class="rt r-dc">Direzione creativa</span></td><td><small>1.05 contenuti grafici</small></td></tr><tr><td><span class="rt r-pro">Foto e video</span></td><td><code>shooting-…-DA-APPROVARE.xlsx · tagli-…</code><small>scena, inquadrature, props, comparse, formati · timecode, titolo</small></td><td><span class="rt r-dc">Direzione creativa</span> poi il cliente, tramite <span class="rt r-acc">Account</span></td><td><small>3.02 shooting list · 3.07 tagli</small></td></tr><tr><td><span class="rt r-acc">Account</span></td><td><code>modifiche-…-[mese].xlsx</code><small>post, modifica richiesta, chi la fa, Stato “Da fare”</small></td><td><span class="rt r-acc">Account</span> prima di smistare</td><td><small>1.09 modifiche del cliente</small></td></tr><tr><td><span class="rt r-adv">ADV</span></td><td><code>piano-adv-…-DA-APPROVARE.xlsx</code><small>campagna, obiettivo, pubblico, budget, motivo di ogni numero</small></td><td><span class="rt r-str">Strategia</span> <span class="rt r-acc">Account</span></td><td><small>2.02 piano ADV mensile</small></td></tr><tr><td><span class="rt r-smm">SMM · community</span></td><td><code>risposte-…-DA-APPROVARE.xlsx</code><small>messaggio, risposta proposta, da girare al cliente</small></td><td><span class="rt r-smm">SMM</span></td><td><small>1.11 community</small></td></tr></table>
+<p class="ml-sources" style="margin-top:14px">Numeri dei passaggi dalla mappatura dei processi. Per la shooting list chi preferisce il documento può tenere il template DOCX: la regola dello Stato vale uguale.</p></div>
+<aside class="ml-notes"><p>Nel laboratorio, chi non tiene un cliente prende la sua riga di questa tabella e produce il proprio file dentro il progetto La Rue Baguette.</p><p>L’ADV lavora dagli export: Claude non è collegato ad Ads Manager.</p></aside>
+</article>
+
+<article class="node" data-title="La skill bozza-da-approvare" data-group="Bozze da approvare" data-topic="bozze">
+<div class="scene ml-scene"><div class="who-bar"><b>Carica</b><span class="rt r-own">Owner</span><i></i><b>Usano</b><span class="rt r-all">Tutti</span></div><h2>La skill bozza-da-approvare</h2>
+<div class="ml-instr ml-skill">
+<div><pre id="skill-bozza">---
+name: bozza-da-approvare
+description: Prepara i file Excel (xlsx) di lavoro dell'agenzia come bozze da approvare: indicazioni PED, testi per le grafiche, shooting list, tagli video, piano ADV, risposte community, modifiche del cliente. Usala ogni volta che chiedono un file, una tabella o righe da incollare in uno sheet.
+---
+
+<span class="h"># Bozza da approvare</span>
+
+Claude prepara, una persona approva. Ogni file che produci è una bozza.
+
+<span class="h">## Colonne</span>
+1. Usa le colonne del template del progetto (template-ped.xlsx o quello indicato),
+   nello stesso ordine. Non rinominarle e non aggiungerne in mezzo.
+2. In fondo aggiungi, in quest'ordine: Stato | Proposto da | Approvato da | Note review.
+3. Stato: scrivi sempre "Da approvare". Non scrivere mai "Approvato".
+4. Proposto da: "Claude per [ruolo di chi ha chiesto]". Approvato da: vuoto.
+5. Se un dato manca, lascia la cella vuota e scrivi in Note review cosa serve.
+   Non inventare.
+
+<span class="h">## File</span>
+- Nome: [tipo]-[cliente]-[aaaa-mm]-DA-APPROVARE.xlsx
+- Stato con menu a tendina: Da approvare, Da correggere, Approvato,
+  Pronto da pubblicare, Programmato.
+- Colori di riga: Da approvare giallo, Da correggere arancio, Approvato verde.
+- Prima riga bloccata, filtri attivi.
+- Secondo foglio "Leggimi": chi l'ha chiesto, data, file del progetto usati,
+  chi deve approvare e entro quando (dal calendario del progetto).
+
+<span class="h">## Chi approva</span>
+- Indicazioni PED: strategia (review interna).
+- Testi in grafica, shooting list, tagli video: direzione creativa.
+- Piano ADV: strategia e account.
+- Modifiche del cliente: account. Qui lo Stato iniziale è "Da fare".
+- Risposte community: SMM. Reclami e richieste commerciali: "Da girare al cliente".
+
+<span class="h">## Revisione</span>
+Se ricevi un file già compilato, non cambiare lo Stato delle righe approvate.
+Scrivi i commenti in Note review e metti "Da correggere" solo dove serve.
+
+<span class="h">## Dopo il file</span>
+Al massimo tre righe: quante righe, quante con dati mancanti, chi deve approvare.</pre></div>
+<aside><p>Una skill di organizzazione: la carica l’Owner come <code>segnali-ai</code>, con lo stesso zip, e arriva a tutti.</p><p>Così i prompt dei ruoli restano corti: basta scrivere “come bozza da approvare”.</p><p>Serve <b>Cloud code execution and file creation</b> acceso nelle impostazioni: è quello che permette a Claude di restituire un vero file xlsx.</p>
+<button class="pill" type="button" data-ok="Copiato: incollalo nel file SKILL.md della cartella bozza-da-approvare.">Copia SKILL.md</button><p class="ml-copy-status" role="status"></p></aside>
+</div></div>
+<aside class="ml-notes"><p>Se il PED vero ha colonne diverse dal template, si corregge il template, non la skill.</p></aside>
+</article>
+
 <!-- ============ REPLICARE ============ -->
 <article class="node" data-title="Il prossimo cliente" data-group="Replicare" data-topic="replica">
-<div class="scene ml-scene"><h2>Il prossimo cliente in un’ora</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><span class="who-note">con l’account</span></div><h2>Il prossimo cliente in un’ora</h2>
 <ul class="ml-check" style="columns:1;max-width:1060px;margin-top:22px">
 <li><span>Prepara ed esporta i dieci file del cliente<small>la parte che richiede più tempo: 30–40 minuti la prima volta</small></span></li>
 <li><span>Apri “Template Marmellata” › Instructions › copia il testo<small>il template vuoto</small></span></li>
@@ -2915,19 +3070,17 @@ designer, foto e video</div><p class="ml-say">Con Can view si usa il progetto e 
 </article>
 
 <article class="node" data-title="Laboratorio" data-group="Replicare" data-topic="replica">
-<div class="scene ml-scene"><h2>Laboratorio: un cliente a testa</h2>
-<p class="ml-intro">Ognuno sceglie un cliente che segue e costruisce il suo progetto, partendo dai file.</p>
-<div class="ml-clock" style="margin-top:34px">
-<div><b>15′</b><h3>File</h3><p>Raccogli ed esporta i materiali, con i nomi standard e il controllo prima di caricare.</p></div>
-<div><b>5′</b><h3>Istruzioni</h3><p>Compila il template: cliente, servizi, ciclo, tono.</p></div>
-<div><b>5′</b><h3>Clic</h3><p>Crea, riempi, condividi, fissa.</p></div>
-<div><b>5′</b><h3>Prova</h3><p>Chat di prova e un prompt del tuo ruolo. Poi si guardano insieme due risultati.</p></div>
-</div></div>
-<aside class="ml-notes"><p>Chi non segue un cliente in prima persona (strategia, account, direzione creativa) gira tra i posti e controlla i file prima del caricamento: è il punto in cui si sbaglia di più.</p><p>Chi finisce prima imposta il progetto “Template Marmellata”.</p></aside>
+<div class="scene ml-scene"><div class="who-bar"><b>Per</b><span class="rt r-all">Tutti</span><span class="who-note">due binari, stessi 30 minuti</span></div><h2>Laboratorio: due binari</h2>
+<div class="lab2">
+<div><span class="rt r-smm">SMM</span><span class="rt r-acc">Account</span><h3>Chi tiene un cliente</h3><p class="ml-intro" style="font-size:16px;margin-top:4px">Costruisce il progetto del proprio cliente. Un progetto per cliente: se due persone seguono lo stesso cliente, lo crea una sola.</p><ol><li><b>15′ File</b> · raccolti ed esportati, con i nomi standard e il controllo prima di caricare.</li><li><b>5′ Istruzioni</b> · il template compilato: cliente, servizi, ciclo, tono.</li><li><b>5′ Clic</b> · crea, riempi, condividi, fissa.</li><li><b>5′ Prova</b> · chat di prova e un file da approvare.</li></ol></div>
+<div><span class="rt r-des">Designer</span><span class="rt r-pro">Foto e video</span><span class="rt r-adv">ADV</span><span class="rt r-str">Strategia</span><span class="rt r-dc">Direzione creativa</span><h3>Chi lavora su più clienti</h3><p class="ml-intro" style="font-size:16px;margin-top:4px">Non crea progetti. Entra nel progetto La Rue Baguette, anche da Can view, e produce il suo file.</p><ol><li><b>5′</b> · la chat di prova dal proprio account.</li><li><b>15′</b> · la propria riga di “Un file per ruolo”: il file xlsx da approvare.</li><li><b>5′</b> · lo passa a chi approva, che lo rilegge e cambia lo Stato.</li><li><b>5′</b> · strategia e direzione creativa girano tra i posti e controllano i file prima del caricamento.</li></ol></div>
+</div>
+<p class="ml-sources" style="margin-top:16px">Alla fine si guardano insieme due risultati: un progetto nuovo e un file approvato.</p></div>
+<aside class="ml-notes"><p>Designer, foto e video e ADV lavorano su più clienti: se ognuno creasse un progetto, la SMM si troverebbe doppioni dei suoi clienti.</p><p>Chi finisce prima imposta il progetto “Template Marmellata”.</p></aside>
 </article>
 
 <article class="node" data-title="Checklist" data-group="Replicare" data-topic="replica">
-<div class="scene ml-scene"><h2>Il progetto è pronto se…</h2>
+<div class="scene ml-scene"><div class="who-bar"><b>Fa</b><span class="rt r-smm">SMM</span><span class="who-note">la strategia ricontrolla</span></div><h2>Il progetto è pronto se…</h2>
 <ul class="ml-check">
 <li><span>Il nome è “Cliente · servizio”<small>si trova subito in Projects</small></span></li>
 <li><span>È stato creato con Project coordinator spento<small>altrimenti non si condivide</small></span></li>
@@ -2939,6 +3092,7 @@ designer, foto e video</div><p class="ml-say">Con Can view si usa il progetto e 
 <li><span>È condiviso con i permessi giusti<small>e compare in “Shared with you”</small></span></li>
 <li><span>La chat di prova funziona<small>anche da un account Can view</small></span></li>
 <li><span>Il changelog ha la prima riga<small>data di creazione e responsabile</small></span></li>
+<li><span>Il primo file da approvare è uscito<small>con la colonna Stato e il nome giusto</small></span></li>
 </ul></div>
 <aside class="ml-notes"><p>Prima di chiudere, ognuno rilegge questa lista sul proprio progetto.</p></aside>
 </article>
@@ -2946,7 +3100,7 @@ designer, foto e video</div><p class="ml-say">Con Can view si usa il progetto e 
 <!-- ============ CHIUSURA ============ -->
 <article class="node" data-title="Da lunedì" data-group="Chiusura" data-topic="fine">
 <div class="scene editorial-scene curiosity-scene"><h2>Da lunedì,<br>un ciclo intero con il progetto.</h2><p class="curiosity-body">Due clienti pilota, uno per ciclo, per un mese completo.<br>Chi segue il cliente tiene aggiornati file e changelog.<br>Al brainstorming successivo si confrontano i tempi con quelli di oggi e si decide come estenderlo.</p><p class="curiosity-last">Buona marmellata.</p></div>
-<aside class="ml-notes"><p>Decisioni da prendere subito, dalle domande aperte del file: abbonamento unico per il team, chi mantiene progetti e skill dopo il corso, quali due clienti fanno da pilota.</p></aside>
+<aside class="ml-notes"><p>Decisioni da prendere subito, dalle domande aperte del file: abbonamento unico per il team, chi mantiene progetti e skill dopo il corso, quali due clienti fanno da pilota.</p><p>E una in più: aggiungere la colonna Stato allo sheet PED vero, così i file da approvare si incollano senza ritocchi.</p></aside>
 </article>
 
 </div>
