@@ -2078,6 +2078,28 @@ SOFTWARE.
 .img-out>div{border:1px solid var(--sand-6);border-radius:12px;background:var(--sand-1);padding:14px 16px}
 .img-out h3{font-size:18px!important;margin:0 0 6px}
 .img-out p{font-size:15px;line-height:1.45;color:var(--muted)}
+.img-out .mail-h{font-size:12.5px;color:var(--muted);margin:-2px 0 10px;font-family:var(--code-font-family)}
+.pv-row{display:flex;gap:10px;align-items:flex-end}
+.pv{position:relative;margin:0;border-radius:8px;overflow:hidden;background:var(--sand-4);box-shadow:0 0 0 1px var(--sand-6)}
+.pv img{display:block;width:100%;height:100%;object-fit:cover}
+.pv figcaption{position:absolute;left:6px;bottom:6px;font-size:11px;line-height:1;padding:4px 6px;border-radius:5px;background:rgba(255,255,255,.88);color:var(--ink)}
+.pv.f45{width:104px;height:130px}.pv.f916{width:73px;height:130px}
+.pv-tab{width:100%;border-collapse:collapse;font-size:13px}
+.pv-tab td{padding:5px 6px;border-top:1px solid var(--sand-6);vertical-align:middle;color:var(--muted)}
+.pv-tab tr:first-child td{border-top:0}
+.pv-tab .pv{width:34px;height:42px;border-radius:5px}
+.pv-tab b{color:var(--ink);font-weight:500}
+@keyframes pvIn{0%{opacity:0;transform:translateY(14px) scale(.94);filter:blur(14px) saturate(.2)}55%{opacity:1;filter:blur(5px) saturate(.6)}100%{opacity:1;transform:none;filter:none}}
+@keyframes rowIn{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+.node.active .pv-row .pv{animation:pvIn 1.1s cubic-bezier(.2,.7,.2,1) both}
+.node.active .pv-row .pv:nth-child(1){animation-delay:.35s}
+.node.active .pv-row .pv:nth-child(2){animation-delay:.6s}
+.node.active .pv-row .pv:nth-child(3){animation-delay:.85s}
+.node.active .pv-tab tr{animation:rowIn .5s ease-out both}
+.node.active .pv-tab tr:nth-child(1){animation-delay:1.1s}
+.node.active .pv-tab tr:nth-child(2){animation-delay:1.3s}
+.node.active .pv-tab tr:nth-child(3){animation-delay:1.5s}
+.img-credit{font-size:11.5px;color:var(--sand-9);margin-top:6px}
 @media (max-width:760px){.flow4,.img-out{grid-template-columns:1fr!important}}
 .tree{margin:0;font:13.5px/1.5 var(--code-font-family);color:var(--ink);background:var(--sand-1);border:1px solid var(--sand-6);border-radius:12px;padding:16px 18px;white-space:pre}
 .tree i{font-style:normal;color:var(--sand-9)}
@@ -3215,7 +3237,7 @@ Al massimo tre righe: quante righe, quante con dati mancanti, chi deve approvare
 </article>
 
 <article class="node" data-title="Proposte di immagini in arrivo" data-group="Dopo il corso" data-topic="dopo">
-<div class="scene ml-scene"><div class="who-bar"><span class="rt do r-des">Designer</span><span class="rt do r-dc">Direzione creativa</span><span class="rt r-smm w">SMM</span></div><h2>In futuro: le proposte di immagini arrivano da sole</h2>
+<div class="scene ml-scene"><div class="who-bar"><span class="rt do r-des">Designer</span><span class="rt do r-dc">Direzione creativa</span><span class="rt r-smm w">SMM</span></div><h2>In futuro: immagini proposte in automatico</h2>
 <p class="ml-intro">Il generatore di immagini si collega a Claude con un connettore MCP. Quando una riga del PED passa ad Approvato, il designer trova già le prime proposte, senza averle chieste.</p>
 <div class="flow7 flow4">
 <div class="r-str"><span class="rt r-str">Strategia</span><h3>Riga approvata</h3><p>Il concept del post è approvato nel PED: è il segnale che fa partire tutto.</p><span class="st ok">Approvato</span></div>
@@ -3224,10 +3246,14 @@ Al massimo tre righe: quante righe, quante con dati mancanti, chi deve approvare
 <div class="r-des"><span class="rt r-des">Designer</span><h3>Sceglie e rifinisce</h3><p>Tiene una proposta, la corregge o le scarta tutte. Poi la direzione creativa approva.</p><span class="st da">Da approvare</span></div>
 </div>
 <div class="img-out">
-<div><h3>Per mail</h3><p>Ogni mattina una mail al designer con le anteprime dei post approvati il giorno prima e il link alla cartella.</p></div>
-<div><h3>Nel file delle proposte</h3><p><code>proposte-[cliente]-[aaaa-mm]-DA-APPROVARE.xlsx</code>: una riga per variante, con concept, link all’immagine, Stato e Note review.</p></div>
+<div><h3>Per mail</h3><p class="mail-h">Claude · Proposte per [cliente], post del 14</p><div class="pv-row"><figure class="pv f45"><img src="https://images.unsplash.com/photo-1623334044303-241021148842?w=208&h=260&fit=crop&q=70&auto=format" alt="croissant su un tavolo" loading="lazy" decoding="async"><figcaption>Variante 1 · 4:5</figcaption></figure><figure class="pv f45"><img src="https://images.unsplash.com/photo-1769138886135-93d1dd8ac06a?w=208&h=260&fit=crop&q=70&auto=format" alt="croissant e caffè" loading="lazy" decoding="async"><figcaption>Variante 2 · 4:5</figcaption></figure><figure class="pv f916"><img src="https://images.unsplash.com/photo-1768203631935-da182455aa6d?w=146&h=260&fit=crop&q=70&auto=format" alt="baguette appena sfornate" loading="lazy" decoding="async"><figcaption>9:16</figcaption></figure></div></div>
+<div><h3>Nel file delle proposte</h3><p class="mail-h">proposte-[cliente]-[aaaa-mm]-DA-APPROVARE.xlsx</p><table class="pv-tab">
+<tr><td><figure class="pv"><img src="https://images.unsplash.com/photo-1623334044303-241021148842?w=68&h=84&fit=crop&q=70&auto=format" alt="" loading="lazy" decoding="async"></figure></td><td><b>[gg/mm]</b> · [rubrica]</td><td>Variante 1 · 4:5</td><td><span class="st da">Da approvare</span></td></tr>
+<tr><td><figure class="pv"><img src="https://images.unsplash.com/photo-1769138886135-93d1dd8ac06a?w=68&h=84&fit=crop&q=70&auto=format" alt="" loading="lazy" decoding="async"></figure></td><td><b>[gg/mm]</b> · [rubrica]</td><td>Variante 2 · 4:5</td><td><span class="st da">Da approvare</span></td></tr>
+<tr><td><figure class="pv"><img src="https://images.unsplash.com/photo-1768203631935-da182455aa6d?w=68&h=84&fit=crop&q=70&auto=format" alt="" loading="lazy" decoding="async"></figure></td><td><b>[gg/mm]</b> · [rubrica]</td><td>Variante 3 · 9:16</td><td><span class="st da">Da approvare</span></td></tr>
+</table></div>
 </div>
-<p class="ml-sources" style="margin-top:16px">Parte da solo, quindi consuma crediti API e i crediti del generatore. In agenzia oggi si usa Higgsfield: va verificato se offre un connettore MCP, altrimenti il passaggio si fa con Make.</p></div>
+<p class="ml-sources" style="margin-top:16px">Parte da solo, quindi consuma crediti API e i crediti del generatore. In agenzia oggi si usa Higgsfield: va verificato se offre un connettore MCP, altrimenti il passaggio si fa con Make.</p><p class="img-credit">Foto di esempio da Unsplash: Conor Brown, Inc inductgroup, Lee Milo.</p></div>
 <aside class="ml-notes"><p>Sono proposte, non contenuti: lo stile lo decidono brandbook ed esempi del cliente, la scelta il designer. Senza questi file in ogni cartella cliente le proposte escono generiche: è il brand hub (A01) del backlog.</p><p>Quando arriverà Duet, lo stesso giro potrà partire dentro l’abbonamento.</p></aside>
 </article>
 
