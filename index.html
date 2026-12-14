@@ -2070,6 +2070,19 @@ SOFTWARE.
 .skr{display:grid;grid-template-columns:230px 1fr;gap:44px;margin-top:24px;align-items:start}
 .skr .ml-prompt+.ml-prompt{margin-top:10px}
 .skr .ml-dl{margin-top:18px}
+.tree{margin:0;font:13.5px/1.5 var(--code-font-family);color:var(--ink);background:var(--sand-1);border:1px solid var(--sand-6);border-radius:12px;padding:16px 18px;white-space:pre}
+.tree i{font-style:normal;color:var(--sand-9)}
+.tree em{font-style:normal;color:var(--muted);font-family:var(--default-font-family,inherit);font-size:12.5px}
+.tree b{font-weight:600}
+.tree .new{color:var(--sand-10);border-bottom:1px dashed var(--sand-8)}
+.tree .pub{color:var(--indigo-11)}
+.tree .prv{color:#a35200}
+.tree-key{display:flex;gap:16px;margin-top:10px;font-size:13px;color:var(--muted)}
+.tree-key span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:0}
+.tree-key .k1::before{background:var(--indigo-9)}.tree-key .k2::before{background:#d97706}.tree-key .k3::before{border:1px dashed var(--sand-9)}
+.ml-deep.trk{grid-template-columns:600px 1fr;gap:36px}
+.trk .ml-dl dd{font-size:15px}
+@media (max-width:760px){.tree{white-space:pre;overflow-x:auto;font-size:12px}.ml-deep.trk{grid-template-columns:1fr!important}}
 @media (max-width:760px){.skr{grid-template-columns:1fr!important;gap:18px}}
 
 /* QR in apertura */
@@ -3190,6 +3203,44 @@ Al massimo tre righe: quante righe, quante con dati mancanti, chi deve approvare
 </ul>
 <p class="ml-sources" style="margin-top:16px">Dal 10 dicembre 2026 è disponibile senza lista d’attesa in oltre 150 paesi. Italia e resto dello Spazio economico europeo non ancora: Anthropic dice che saranno i prossimi. Fonte: claude.com/product/claude-duet.</p></div>
 <aside class="ml-notes"><p>Quando arriva in Italia, buona parte della colonna “autonomo” della slide precedente si potrà fare dentro l’abbonamento.</p><p>Il metodo non cambia: Claude prepara, una persona approva.</p></aside>
+</article>
+
+<article class="node" data-title="Come è fatta la repo" data-group="Dopo il corso" data-topic="dopo">
+<div class="scene ml-scene"><div class="who-bar"><span class="rt do r-own">Owner</span><span class="who-note">e chi mantiene le skill</span></div><h2>Come è fatta la repo di Marmellata</h2>
+<div class="ml-deep trk" style="margin-top:20px">
+<div><pre class="tree"><span class="prv"><b>marmellata/</b></span>                      <em>repo privata dell’agenzia</em>
+<i>├─</i> <b>CLAUDE.md</b>                      <em>chi siamo, regole, @import</em>
+<i>├─</i> .claude/
+<i>│  ├─</i> settings.json                <em>plugin attivi, permessi</em>
+<i>│  └─</i> rules/clienti.md             <em>vale solo dentro clienti/</em>
+<i>├─</i> <span class="prv"><b>clienti/</b></span>
+<i>│  ├─</i> _template/CLIENTE.md
+<i>│  └─</i> la-rue-baguette/
+<i>│     ├─</i> <b>CLIENTE.md</b>                <em>brief, tono, ciclo, servizi</em>
+<i>│     └─</i> brandbook.md · rubriche.xlsx · ped-storico.xlsx
+<i>├─</i> <span class="pub"><b>plugins/marmellata/</b></span>            <em>= marmellata-skills, pubblica</em>
+<i>│  ├─</i> .claude-plugin/plugin.json
+<i>│  ├─</i> skills/
+<i>│  │  ├─</i> <b>contesto-marmellata/</b>      <em>la skill generale</em>
+<i>│  │  ├─</i> bozza-da-approvare/ · segnali-ai/ · progetto-cliente/
+<i>│  │  └─</i> <span class="new">ricerca-trend/ · shooting-list/ · piano-adv/</span>
+<i>│  │       └─</i> SKILL.md + reference.md + scripts/
+<i>│  ├─</i> agents/
+<i>│  │  └─</i> <span class="new">review-strategia.md · controllo-brand.md</span>
+<i>│  ├─</i> <span class="new">hooks/hooks.json</span>             <em>controlli automatici</em>
+<i>│  └─</i> <span class="new">.mcp.json</span>                    <em>ClickUp, Drive</em>
+<i>└─</i> <span class="new">automazioni/</span>                    <em>quello che parte da solo</em></pre>
+<div class="tree-key"><span class="k1">pubblico: solo il metodo</span><span class="k2">privato: i clienti</span><span class="k3">da scrivere</span></div></div>
+<div><dl class="ml-dl">
+<dt>CLAUDE.md</dt><dd>Il primo file che Claude legge: chi è l’agenzia e le regole valide ovunque. Richiama gli altri file con <code>@percorso</code>.</dd>
+<dt>.claude/rules/</dt><dd>Regole che si attivano solo in una cartella, per esempio dentro <code>clienti/</code>.</dd>
+<dt>CLIENTE.md</dt><dd>Un file per cliente, dal template: lo stesso contenuto delle istruzioni del progetto Claude.</dd>
+<dt>skills/</dt><dd>Una cartella per skill con il suo SKILL.md. Quelle tratteggiate sono le prossime da scrivere, partendo dai passaggi con più ore.</dd>
+<dt>agents/</dt><dd>Subagent con un solo compito, i suoi strumenti e il suo modello. Lavorano in parallelo e restituiscono solo il risultato.</dd>
+<dt>hooks · .mcp.json</dt><dd>Controlli che partono da soli, per esempio sul nome del file, e collegamenti agli strumenti.</dd>
+<dt>automazioni/</dt><dd>Quello che parte senza una persona: crediti API, con un responsabile.</dd>
+</dl></div></div></div>
+<aside class="ml-notes"><p>È la struttura che Claude Code legge oggi: CLAUDE.md e .claude/ per il progetto, un plugin con skills, agents, hooks e .mcp.json per il metodo da distribuire. Se manca CLAUDE.md, Claude Code legge anche un AGENTS.md.</p><p>La cartella clienti/ resta privata. Chi non usa Claude Code non la vede: per loro il cliente vive nel progetto Claude condiviso.</p><p>Le skill da scrivere sono esempi: l’elenco vero esce dalla mappatura dei processi, partendo dai passaggi che oggi richiedono più ore.</p></aside>
 </article>
 
 <article class="node" data-title="Le skill in una repo" data-group="Dopo il corso" data-topic="dopo">
